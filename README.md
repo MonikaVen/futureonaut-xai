@@ -1,7 +1,3 @@
-# Repository status
-
-The v0.4 standalone browser demo is available in `demos/Dynamic_Model_Builder.html`. The full Python/TypeScript source distribution has not yet been transferred to this repository. The following documentation describes the tested local v0.4 distribution; source-install commands require that distribution.
-
 # Futureonaut XAI 0.4.0 — Dynamic model builder and browser training
 
 A NumPy educational AI library with a bundled, offline TypeScript visualisation engine. No Node.js or web server is required for end users. This release extends the tested local v0.3 source snapshot, not a clone of the remote GitHub repository.

@@ -1,0 +1,79 @@
+{
+  "id": "M07-XOR",
+  "title": "Teach the Machine",
+  "dataset": "xor_truth_table",
+  "objectives": [
+    {
+      "id": "nonlinearity",
+      "description": "Compare a single sigmoid output against a nonlinear hidden layer on XOR.",
+      "evidence": "two runs, same seed, learning rate, clipping and training budget; baseline has no hidden layer; candidate has nonlinear hidden layer; candidate accuracy 100% and lower MSE"
+    },
+    {
+      "id": "clipping",
+      "description": "Demonstrate the global gradient norm constraint using a matched training step.",
+      "evidence": "from identical initial parameters, compare unclipped and clipped gradients; raw norm greater than threshold, applied norm at most threshold"
+    }
+  ],
+  "parameters": {
+    "depth": {
+      "label": "Hidden layers",
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "default": 1
+    },
+    "learning_rate": {
+      "label": "Learning rate",
+      "values": [
+        0.05,
+        0.2,
+        0.5,
+        1,
+        2
+      ],
+      "default": 1
+    },
+    "clip": {
+      "label": "Global gradient norm cap",
+      "values": [
+        null,
+        0.01,
+        0.1,
+        1
+      ],
+      "default": null
+    },
+    "seed": {
+      "label": "Seed",
+      "values": [
+        42,
+        7,
+        17,
+        100
+      ],
+      "default": 42
+    },
+    "dataset": {
+      "label": "Dataset",
+      "values": [
+        "xor",
+        "and",
+        "or",
+        "xnor"
+      ],
+      "default": "xor"
+    },
+    "clip_mode": {
+      "label": "Clipping method",
+      "values": [
+        "norm",
+        "value"
+      ],
+      "default": "norm"
+    }
+  },
+  "training_epochs": 1000
+}
