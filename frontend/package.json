@@ -1,9 +1,9 @@
 {
   "name": "futureonaut-xai-visualisation",
-  "version": "0.4.0",
+  "version": "0.6.0",
   "private": true,
   "scripts": {
-    "build": "tsc -p tsconfig.json && python learning/build.py",
+    "build": "tsc -p tsconfig.json && python learning/build.py && tsc -p curriculum/tsconfig.json && tsc -p advanced/tsconfig.json",
     "test": "npm run build && node --test tests/*.test.cjs"
   },
   "devDependencies": {

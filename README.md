@@ -1,137 +1,78 @@
-# Futureonaut XAI 0.4.0 — Dynamic model builder and browser training
+# Futureonaut XAI v0.6.0 — Core and advanced AI laboratories
 
-A NumPy educational AI library with a bundled, offline TypeScript visualisation engine. No Node.js or web server is required for end users. This release extends the tested local v0.3 source snapshot, not a clone of the remote GitHub repository.
+Futureonaut XAI is a teaching-scale computational observability framework for AI education. The release preserves the 15 live browser missions (including the dynamic MLP builder and causal/dilated TCN) and adds **21 configurable advanced Python lab groups** with 63 guided exercises, reading links and portable observed traces. Two advanced subsets (Bayesian updating and noiseless optimiser comparison) execute live in TypeScript. The other advanced experiments are run in Python and can be replayed or imported in the offline browser catalogue; changing a Python-only parameter does not recompute the displayed default recording.
 
-## New in v0.4: interactive learning laboratory
-
-```python
-from futureonaut_xai import export_learning_lab
-
-export_learning_lab('teach_the_machine.html', open_browser=True,
-                    defaults={'depth': 2, 'dataset': 'xor', 'seed': 42})
-```
-
-Open `demos/Dynamic_Model_Builder.html` for a ready-to-run version. No server, CDN, Node.js or Python runtime is needed to use the generated HTML. The frontend performs full-batch mean-squared-error SGD in TypeScript with a sigmoid output. Its editable architecture has two inputs, zero to three hidden layers (independent widths from 1–8 and activation functions), and one output. Configure XOR, AND, OR or XNOR, seed, learning rate, gradient clipping mode/threshold, and target epoch (maximum 10,000). Build/reset applies the selected configuration and reinitialises the network. Train one step, 100 steps or to a target; pause retains the last completed chunk. Training uses a blob Web Worker with batches of at most 25 updates and falls back to bounded main-thread batches if worker construction is unavailable. The displayed metrics and decision surface are refreshed at chunk boundaries.
-
-Select a sample or custom input, animate the forward pass, and inspect neuron calculations. The last training trace includes activation derivatives, error signals, raw and clipped gradients, and before/after weights and biases. Save runs and export JSON evidence including model snapshots, loss histories, the last detailed training trace, a matched clipping experiment, hypotheses and reflections. Saved runs live in browser memory until exported. The XOR comparison requires the same seed, dataset, learning rate, clipping settings and 1,000 epochs; different architectures have different initial parameter arrays. Clipping comparisons instead use identical arrays. These are formative checks, not validated grading or educational outcome measures. Decision surfaces interpolate Boolean training inputs and do not establish generalisation.
-
-### Development and verification
+## Install and run
 
 ```bash
+# Base package: NumPy, bundled browser frontend, core and advanced trace replay
 python -m pip install -e .
-python -m unittest discover -s tests -v
+# Full advanced computational laboratories (PyTorch, scikit-learn, matplotlib)
+python -m pip install -e '.[advanced]'
+python -m futureonaut_xai.advanced --list
+python -m futureonaut_xai.advanced probability --config '{"prior":0.5}'
+python -m futureonaut_xai.advanced sequence --config '{"steps":80,"seed":7}'
+```
+
+The CLI writes `advanced_results/<lab>.json` and `<lab>.html`; use `--out` to select the destination. Open `demos/Futureonaut_Academy.html` for the core curriculum and expand the Advanced laboratories panel, or open `demos/Futureonaut_Advanced_Labs.html` directly. Readings require internet. No network calls, downloaded model weights, datasets or account services are needed for the experiments. If local file execution is blocked, serve the demo directory with `python -m http.server 8000 --bind 127.0.0.1 --directory demos`.
+
+```python
+from futureonaut_xai import export_academy, export_advanced_academy, run_lab, advanced_catalogue
+export_academy('academy.html')
+export_advanced_academy('advanced.html')
+trace = run_lab('language', heads=4, steps=50, seed=42)
+trace.export('transformer.json')
+trace.visualize('transformer.html')
+print(advanced_catalogue()['labs'][0])
+```
+
+## Coverage and actual execution scope
+
+| Week | Advanced lab IDs | Executed concepts |
+|---|---|---|
+| 1 | Core mission | Rules vs learned policy, shift |
+| 2 | probability | Bayes, Bernoulli MLE/MAP, entropy, cross entropy, KL, scalar reverse-mode autodiff |
+| 3 | reasoning | DFS, minimax/alpha-beta, CSP, exact Bayesian network |
+| 4 | classifiers | k-NN, trees, forests, linear/RBF SVM |
+| 5 | mixture, representations | GMM/EM, density anomaly score, AE, contrastive representations |
+| 6 | reliability, uncertainty | Fold-safe CV, leakage control, imbalance, ROC-AUC/AP, Brier/ECE, validation temperature scaling, paired bootstrap, ensemble uncertainty |
+| 7 | optimizers, regularization | SGD, momentum, Adam/AdamW, scheduling, dropout, batch/layer norm, initialization, decay |
+| 8 | vision | Trainable small residual CNN and ViT; contrastive lab W5 |
+| 9 | sequence | Trainable RNN/LSTM/GRU/TCN, diagonal SSM and input-selective recurrence; held-out forecasting, gate and kernel evidence |
+| 10 | language, tokenization | BPE-style merges, learned embeddings, QKV, RoPE, residuals, FFN, pre-norm, CE, KV caching, output-head LoRA |
+| 11 | generative | VAE-style objective, GAN, 16-step toy DDPM; neural next-token model W10 |
+| 12 | retrieval, grounded_generation | learned dual encoder, source-linked extraction, knowledge graph, hypothesis update, retrieval-conditioned toy neural generation |
+| 13 | rl | SARSA, DQN with replay/target, PPO with Monte Carlo advantage and critic |
+| 14 | latent_world, uncertainty_planning | trainable encoder/dynamics/decoder, latent rollouts, action selection, shifted dynamics, ensemble risk-sensitive planning |
+| 15 | explainability, trustworthy | permutation importance, fixed-baseline exact Shapley, LIME-style surrogate, IG, Grad-CAM, activation patching/ablation, counterfactual, synthetic FGSM, fairness, Laplace DP count, simulated policy gates |
+
+## Teaching materials
+
+- `curriculum/Handbook.pdf`: complete core handbook plus advanced lecture and lab pages.
+- `curriculum/LECTURES.md`: editable 15-week core lecture content and 45 exercises.
+- `curriculum/ADVANCED_LABS.md`: advanced lecture content, 63 exercises, configuration choices, scope and research links.
+- `futureonaut_xai/web/advanced_manifest.json`: authoritative advanced catalogue. Modify this JSON to edit lesson text and permissible configuration choices; new algorithms still require a registry entry and implementation. This is not a universal model/manifest compiler.
+- `curriculum/build_advanced.py`: regenerate default numerical traces, portable trace bundle and Markdown notes (advanced dependencies required). Runtime-generated recordings are provenance-labelled, not scripted success messages.
+- `validation/advanced/`: actual executed default trace JSON files; `validation/advanced_runs.txt` enumerates events.
+
+## Scientific limitations
+
+These are deliberately small synthetic experiments, not production benchmarks. PyTorch/scikit-learn wrap existing numerical engines, and the traces expose selected states, not all internal solver operations. The state-space experiment demonstrates simplified diagonal/conditional recurrence, **not full Mamba**; the latent learner is reconstruction-regularised predictive learning, **not a complete JEPA/Dreamer implementation**. LoRA adapts only the tiny Transformer's output head. The retrieval-conditioned generator uses four synthetic documents; it is not a pretrained or externally grounded LLM. Fixed-baseline Shapley does not estimate conditional SHAP values, and the LIME-style local surrogate is not the reference LIME package. The PPO example uses Monte Carlo returns without GAE; results are not a performance ranking. Ensemble spread is not calibrated uncertainty, and risk-sensitive planning is not a safety guarantee. The privacy example simulates individual sensitivity-one count releases; repeated releases require composition accounting. The agent operates only simulated allowlisted tools. No independent student study, validated grading, universal runtime, production privacy or safety guarantee is provided.
+
+Core course remains 6 ECTS, with the advanced material intended for elective independent work or a second semester. The original APIs remain available (see `README_v051.md`, `README_v04.md`).
+
+## Build and verification
+
+```bash
+python -m pip install -e '.[advanced]'
+python curriculum/build_content.py
+python curriculum/build_advanced.py
 npm install --prefix frontend
 npm test --prefix frontend
-python examples/learning_lab.py
-```
-
-`frontend/learning/` contains the TypeScript trainer, worker, interface, manifest and build script. `futureonaut_xai/web/` contains compiled assets. The new builder is a separate interface from the v0.3 trace viewer, and both are bundled in the Python package. The mission manifest configures the supplied lesson, not arbitrary new games. No server-side training, persistent accounts, arbitrary datasets, or full drag-and-drop architecture graph are included.
-
-## Quick start
-
-```bash
-python -m pip install -e .
-python examples/visualise.py
-```
-
-Open `demos/TypeScript_Explorer.html` in a browser. The explorer includes eight real Python trace experiments, playback, stepping, speed control, keyboard-selectable neurons, live forward prediction from exported weights, gradient clipping threshold/mode interventions, attention matrices, training curves and world-model rollout replay. Raw evidence and equations are available for inspection. Live browser recomputations are explicitly labelled separately from recorded Python computations.
-
-## Use the visualisation engine from Python
-
-```python
-from futureonaut_xai.neural import MLP
-from futureonaut_xai.optim import clip_gradients
-from futureonaut_xai import export_html
-
-model = MLP([2, 4, 1], seed=42)
-model.fit([[0,0], [0,1], [1,0], [1,1]], [0,1,1,0],
-          epochs=1200, learning_rate=.7, max_norm=1., trace_every=100)
-trace = model.trace_forward([0,1])
-trace.visualize('prediction.html', open_browser=True)
-# British spelling is also supported: trace.visualise(...)
-_, clipping = clip_gradients({'w':[3.,4.], 'b':[12.]}, 5.)
-export_html({'Prediction': trace, 'Clipping': clipping}, 'laboratory.html')
-```
-
-HTML files embed the compiled JS, CSS and traces. Share only if the underlying model parameters and inputs may be disclosed. JSON import is intended for trusted small educational traces (20 MB import limit; schema envelope checks, not full adversarial-input validation).
-
-## Develop the frontend
-
-```bash
-npm install --prefix frontend
-npm run build --prefix frontend
-npm test --prefix frontend
 python -m unittest discover -s tests -v
-python examples/visualise.py
+python curriculum/build_handbook.py
+python examples/academy.py
+python examples/advanced.py
 ```
 
-`frontend/src/engine.ts` implements pure forward and clipping operations, `frontend/src/viewer.ts` implements the SVG and playback interface. TypeScript 5.8.3 is pinned. Compiled JS is stored in `futureonaut_xai/web/` and included in Python distributions via package data. GitHub Actions CI is provided (not run remotely yet). The offline viewer supports small MLPs (up to 16 neurons per layer and 10 layers); more extensive tensors remain inspectable as raw trace data. Live browser training, arbitrary network editing and hosted collaboration are not implemented. Backpropagation and training are replayed from Python, not performed in the browser. The browser has no Python dependency at runtime.
-
-## Previous version documentation
-
-### v0.2 computational API and legacy explorer
-
-An educational NumPy library for Futureonaut Academy. This source release extends v0.1 with observable multilayer perceptrons, analytic backpropagation, gradient clipping and an offline prediction explorer. It is not published to PyPI.
-
-## Start here
-
-Open `demos/Observable_AI_Explorer.html` in a browser. No installation, network requests or server needed. The explorer replays actual Python-generated traces for four XOR inputs, before and after training, and separate clipping/training-step examples. It does not retrain the network in JavaScript.
-
-Python 3.10+ and NumPy:
-
-```bash
-python -m pip install -e .
-python -m unittest discover -s tests -v
-python examples/run.py
-python examples/observable.py
-```
-
-Optional plotting: `python -m pip install -e '.[plot]'`.
-
-## Observe a prediction
-
-```python
-from futureonaut_xai.neural import MLP
-m = MLP([2, 4, 1], activation='tanh', output_activation='sigmoid', seed=42)
-X = [[0,0],[0,1],[1,0],[1,1]]
-y = [0,1,1,0]
-fit = m.fit(X, y, epochs=1200, learning_rate=.7, max_norm=1., trace_every=100)
-print(m.predict(X))
-trace = m.trace_forward([0,1])
-for event in trace.events:
-    print(event['kind'], event['state'])
-trace.export('prediction.json')
-```
-
-The `forward_layer` event records every input activation, weight, individual product, bias, preactivation and output. Weights are indexed `[output_neuron, input_neuron]`. Supported activations: linear, ReLU, tanh, sigmoid. `predict` returns a two-dimensional array `[samples, outputs]`. The teaching loss is mean squared error over all samples and output units. A single sigmoid output can be thresholded for binary classification, but is not assumed calibrated.
-
-## Observe backpropagation and clipping
-
-```python
-from futureonaut_xai.optim import clip_gradients
-clipped, trace = clip_gradients({'weights':[3.,4.], 'bias':[12.]}, 5.)
-print(trace.events[0]['metrics'])
-step = m.train_step([[0,1]], [1], learning_rate=.1, max_norm=.01)
-step.export('training_step.json')
-```
-
-`mode='norm'` clips the joint L2 norm over ALL weights and biases with a single scale; `mode='value'` clamps individual components. The threshold is named `max_norm` for both modes for API consistency. Value clipping does not bound the global norm to that threshold. Raw arrays are not mutated. In the network, clipping occurs after backpropagation and before SGD. Each training-step trace records batch forward pass, MSE, layerwise upstream gradients, activation derivatives, deltas, weight and bias gradients, raw/applied gradients, parameters before/after, and post-update predictions. Use `max_norm=None` to disable clipping. `fit` records metrics every epoch and full detail every `trace_every` epochs (and the final epoch); it is deliberately intended for small educational workloads, not large-scale training.
-
-## Learning exercises
-
-- M02: Calculate the global norm of [3,4,12]. Predict the scale at thresholds 5 and 15; compare with value clipping. Explain why componentwise clipping can alter direction.
-- M07: Select an XOR sample and a hidden neuron. Reconstruct the weighted sum from the trace, apply tanh, then compute the sigmoid output. Compare the initial and trained model.
-- M07: Reconstruct an SGD update from the raw and clipped gradients. Verify the actual parameter values. Compare `max_norm=None` and several thresholds on the same initialisation; assess loss, update size and stability, not just speed.
-- M06: Explain why fitting all four XOR inputs is not evidence of out-of-distribution generalisation.
-
-## Retained v0.1 modules
-
-- `math.gradient_descent`: objective, parameter and gradient at each iteration.
-- `evaluation.overfitting`: polynomial regression on noisy synthetic sine data with independent validation data, no held-out test set.
-- `transformers.attention`: single-head scaled dot-product attention, optional causal mask. Attention is not inherently causal attribution.
-- `world_models.LinearWorldModel`: least-squares action-conditioned dynamics and bounded exhaustive planning, not a neural latent model.
-- `core.Trace`: versioned JSON events and optional metric plots. New events use the existing schema, preserving compatibility.
-
-## Validation and limitations
-
-15 tests cover legacy functions, clipping, zero/invalid inputs, numerical finite-difference gradient checks across activations, forward replay, parameter-update replay, immutable trace snapshots and XOR convergence. See `traces/observable_summary.json` for the generated numerical results. The offline explorer uses fixed trained/untrained checkpoints and precomputed clipping thresholds. It is not an arbitrary architecture editor or live browser training engine. This release adds transparent computation, not a general causal explanation method for black-box predictions. PyTorch adapters, larger models, adaptive tutoring and curriculum-wide assessment remain proposed. Full traces can be large and contain sensitive inputs; use small synthetic examples and avoid sharing private data.
+`validation/advanced_browser.py` requires Playwright and `/usr/bin/chromium`. Adjust the executable for your platform. On this release, 44 Python tests and 39 TypeScript tests passed; the advanced browser smoke test verified all 21 default recordings, both live subsets, JSON import and embedded navigation. Advanced tests skip if PyTorch or scikit-learn is missing; install the extra for full verification. Full browser regression logs are in `validation/`. Results depend on seeds, dependency versions, dtype and platform; no bitwise portability claim is made.

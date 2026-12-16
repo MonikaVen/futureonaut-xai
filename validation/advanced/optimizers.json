@@ -1,0 +1,7811 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "optimizer_race",
+  "config": {
+    "steps": 50,
+    "lr": 0.05,
+    "seed": 42
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 1,
+        "old": [
+          3.0,
+          -2.0
+        ],
+        "gradient": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "new": [
+          2.848476414601228,
+          -0.9948000794687974
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.005044932825362
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 2,
+        "old": [
+          2.848476414601228,
+          -0.9948000794687974
+        ],
+        "gradient": [
+          2.9235215341818734,
+          -9.853944323048854
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.9235215341818734,
+          -9.853944323048854
+        ],
+        "new": [
+          2.702300337892134,
+          -0.5021028633163547
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 4.91174998483838
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 3,
+        "old": [
+          2.702300337892134,
+          -0.5021028633163547
+        ],
+        "gradient": [
+          2.5071968190267504,
+          -5.151246583849779
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.5071968190267504,
+          -5.151246583849779
+        ],
+        "new": [
+          2.5769404969407965,
+          -0.24454053412386573
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 3.6193115265346676
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 4,
+        "old": [
+          2.5769404969407965,
+          -0.24454053412386573
+        ],
+        "gradient": [
+          2.589724537257525,
+          -2.4770296004730157
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.589724537257525,
+          -2.4770296004730157
+        ],
+        "new": [
+          2.4474542700779205,
+          -0.12068905410021494
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 3.0678454409593465
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 5,
+        "old": [
+          2.4474542700779205,
+          -0.12068905410021494
+        ],
+        "gradient": [
+          2.445774154327492,
+          -1.2921949337595073
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.445774154327492,
+          -1.2921949337595073
+        ],
+        "new": [
+          2.325165562361546,
+          -0.05607930741223957
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 2.7189218897952245
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 6,
+        "old": [
+          2.325165562361546,
+          -0.05607930741223957
+        ],
+        "gradient": [
+          2.4131053598478287,
+          -0.4830138805795008
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.4131053598478287,
+          -0.4830138805795008
+        ],
+        "new": [
+          2.2045102943691544,
+          -0.031928613383264526
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 2.4350300007526777
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 7,
+        "old": [
+          2.2045102943691544,
+          -0.031928613383264526
+        ],
+        "gradient": [
+          2.211113364125276,
+          -0.20656201313584197
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.211113364125276,
+          -0.20656201313584197
+        ],
+        "new": [
+          2.0939546261628905,
+          -0.021600512726472426
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 2.194655898964718
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 7,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 8,
+        "old": [
+          2.0939546261628905,
+          -0.021600512726472426
+        ],
+        "gradient": [
+          2.140705560388095,
+          -0.3019343735530481
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.140705560388095,
+          -0.3019343735530481
+        ],
+        "new": [
+          1.9869193481434857,
+          -0.006503794048820021
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.9741357446986145
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 8,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 9,
+        "old": [
+          1.9869193481434857,
+          -0.006503794048820021
+        ],
+        "gradient": [
+          2.023794426551736,
+          -0.16092620057110013
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.023794426551736,
+          -0.16092620057110013
+        ],
+        "new": [
+          1.885729626815899,
+          0.0015425159797349854
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.7780000095033535
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 9,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 10,
+        "old": [
+          1.885729626815899,
+          0.0015425159797349854
+        ],
+        "gradient": [
+          1.9735746569466261,
+          0.010432568698724564
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.9735746569466261,
+          0.010432568698724564
+        ],
+        "new": [
+          1.7870508939685676,
+          0.0010208875447987572
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.596780659873824
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 10,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 11,
+        "old": [
+          1.7870508939685676,
+          0.0010208875447987572
+        ],
+        "gradient": [
+          1.7685646576140417,
+          -0.057884078992406565
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.7685646576140417,
+          -0.057884078992406565
+        ],
+        "new": [
+          1.6986226610878656,
+          0.003915091494419085
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.4427361120876594
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 11,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 12,
+        "old": [
+          1.6986226610878656,
+          0.003915091494419085
+        ],
+        "gradient": [
+          1.8208767949552687,
+          0.023697966737310637
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.8208767949552687,
+          0.023697966737310637
+        ],
+        "new": [
+          1.607578821340102,
+          0.0027301931575535532
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.2921921031840036
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 12,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 13,
+        "old": [
+          1.607578821340102,
+          0.0027301931575535532
+        ],
+        "gradient": [
+          1.5647460391237913,
+          -0.00791142347328743
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.5647460391237913,
+          -0.00791142347328743
+        ],
+        "new": [
+          1.5293415193839126,
+          0.0031257643312179247
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.1694915934690187
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 13,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 14,
+        "old": [
+          1.5293415193839126,
+          0.0031257643312179247
+        ],
+        "gradient": [
+          1.5825724379392474,
+          0.06780204974858708
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.5825724379392474,
+          0.06780204974858708
+        ],
+        "new": [
+          1.4502128974869501,
+          -0.0002643381562114299
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.0515590733920517
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 14,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 15,
+        "old": [
+          1.4502128974869501,
+          -0.0002643381562114299
+        ],
+        "gradient": [
+          1.4914861586465489,
+          0.040438718738673975
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.4914861586465489,
+          0.040438718738673975
+        ],
+        "new": [
+          1.3756385895546228,
+          -0.002286274093145129
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.9462168997820609
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 15,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 16,
+        "old": [
+          1.3756385895546228,
+          -0.002286274093145129
+        ],
+        "gradient": [
+          1.589803349641669,
+          -0.06350424256991284
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.589803349641669,
+          -0.06350424256991284
+        ],
+        "new": [
+          1.2961484220725394,
+          0.0008889380353505135
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.8400043170747205
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 16,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 17,
+        "old": [
+          1.2961484220725394,
+          0.0008889380353505135
+        ],
+        "gradient": [
+          1.2449241491653857,
+          -0.07248789247128265
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.2449241491653857,
+          -0.07248789247128265
+        ],
+        "new": [
+          1.2339022146142702,
+          0.004513332658914646
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.7613591884734504
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 17,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 18,
+        "old": [
+          1.2339022146142702,
+          0.004513332658914646
+        ],
+        "gradient": [
+          1.2955001568718199,
+          0.15803055586123563
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.2955001568718199,
+          0.15803055586123563
+        ],
+        "new": [
+          1.1691272067706793,
+          -0.0033881951341471353
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.6834866121370406
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 18,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 19,
+        "old": [
+          1.1691272067706793,
+          -0.0033881951341471353
+        ],
+        "gradient": [
+          1.1577324610051918,
+          -0.11789759903772415
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.1577324610051918,
+          -0.11789759903772415
+        ],
+        "new": [
+          1.1112405837204198,
+          0.002506684817739072
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.6174592347975271
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 19,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 20,
+        "old": [
+          1.1112405837204198,
+          0.002506684817739072
+        ],
+        "gradient": [
+          1.0287924621512958,
+          0.09012612695986083
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.0287924621512958,
+          0.09012612695986083
+        ],
+        "new": [
+          1.059800960612855,
+          -0.0019996215302539692
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.5616090304892862
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 20,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 21,
+        "old": [
+          1.059800960612855,
+          -0.0019996215302539692
+        ],
+        "gradient": [
+          1.1341263777331991,
+          0.03431921152797981
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.1341263777331991,
+          0.03431921152797981
+        ],
+        "new": [
+          1.003094641726195,
+          -0.0037155821066529597
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.5031684578818582
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 21,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 22,
+        "old": [
+          1.003094641726195,
+          -0.0037155821066529597
+        ],
+        "gradient": [
+          0.9365436709973256,
+          -0.01393968875985762
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.9365436709973256,
+          -0.01393968875985762
+        ],
+        "new": [
+          0.9562674581763287,
+          -0.0030185976686600787
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.45726928544293455
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 22,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 23,
+        "old": [
+          0.9562674581763287,
+          -0.0030185976686600787
+        ],
+        "gradient": [
+          0.9679360390904016,
+          -0.008317117013699492
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.9679360390904016,
+          -0.008317117013699492
+        ],
+        "new": [
+          0.9078706562218086,
+          -0.002602741817975104
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.41214843553916386
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 23,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 24,
+        "old": [
+          0.9078706562218086,
+          -0.002602741817975104
+        ],
+        "gradient": [
+          0.9950135340166276,
+          -0.0036678633022828103
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.9950135340166276,
+          -0.0036678633022828103
+        ],
+        "new": [
+          0.8581199795209773,
+          -0.002419348652860963
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.36821421586606173
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 24,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 25,
+        "old": [
+          0.8581199795209773,
+          -0.002419348652860963
+        ],
+        "gradient": [
+          0.9260113358281667,
+          -0.017435579579720487
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.9260113358281667,
+          -0.017435579579720487
+        ],
+        "new": [
+          0.8118194127295689,
+          -0.0015475696738749389
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.32953735430176856
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 25,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 26,
+        "old": [
+          0.8118194127295689,
+          -0.0015475696738749389
+        ],
+        "gradient": [
+          0.8407313525985673,
+          0.047653125845104644
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.8407313525985673,
+          0.047653125845104644
+        ],
+        "new": [
+          0.7908011289146047,
+          -0.002738897820002555
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.31272072055264877
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 26,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 27,
+        "old": [
+          0.7908011289146047,
+          -0.002738897820002555
+        ],
+        "gradient": [
+          0.6450855469290381,
+          -0.05935609983575569
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6450855469290381,
+          -0.05935609983575569
+        ],
+        "new": [
+          0.7746739902413788,
+          -0.0012549953241086627
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.30006777064456763
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 27,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 28,
+        "old": [
+          0.7746739902413788,
+          -0.0012549953241086627
+        ],
+        "gradient": [
+          0.7276367248120993,
+          -0.07643773806542083
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.7276367248120993,
+          -0.07643773806542083
+        ],
+        "new": [
+          0.7564830721210763,
+          0.0006559481275268579
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.28613547054260086
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 28,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 29,
+        "old": [
+          0.7564830721210763,
+          0.0006559481275268579
+        ],
+        "gradient": [
+          0.728968846998408,
+          0.15605361239870819
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.728968846998408,
+          0.15605361239870819
+        ],
+        "new": [
+          0.7382588509461161,
+          -0.003245392182440847
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.27256572835222903
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 29,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 30,
+        "old": [
+          0.7382588509461161,
+          -0.003245392182440847
+        ],
+        "gradient": [
+          0.6516757393767918,
+          0.06437391363473961
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6516757393767918,
+          0.06437391363473961
+        ],
+        "new": [
+          0.7219669574616963,
+          -0.004854740023309337
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.260735986336719
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 30,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 31,
+        "old": [
+          0.7219669574616963,
+          -0.004854740023309337
+        ],
+        "gradient": [
+          0.5536799803001158,
+          -0.08203590323167086
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.5536799803001158,
+          -0.08203590323167086
+        ],
+        "new": [
+          0.7081249579541934,
+          -0.0028038424425175655
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.2507597857010264
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 31,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 32,
+        "old": [
+          0.7081249579541934,
+          -0.0028038424425175655
+        ],
+        "gradient": [
+          0.724400264464694,
+          0.030583808710752166
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.724400264464694,
+          0.030583808710752166
+        ],
+        "new": [
+          0.6900149513425761,
+          -0.0035684376602863697
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.23812398527482556
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 32,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 33,
+        "old": [
+          0.6900149513425761,
+          -0.0035684376602863697
+        ],
+        "gradient": [
+          0.7611376093218616,
+          0.04365034691712884
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.7611376093218616,
+          0.04365034691712884
+        ],
+        "new": [
+          0.6709865111095296,
+          -0.004659696333214591
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.2252200128950583
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 33,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 34,
+        "old": [
+          0.6709865111095296,
+          -0.004659696333214591
+        ],
+        "gradient": [
+          0.6361140038846858,
+          -0.09283214259860263
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6361140038846858,
+          -0.09283214259860263
+        ],
+        "new": [
+          0.6550836610124124,
+          -0.002338892768249525
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.2145946535596195
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 34,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 35,
+        "old": [
+          0.6550836610124124,
+          -0.002338892768249525
+        ],
+        "gradient": [
+          0.7408812491381278,
+          -0.042519360170656745
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.7408812491381278,
+          -0.042519360170656745
+        ],
+        "new": [
+          0.6365616297839592,
+          -0.0012759087639831065
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.20261349397247524
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 35,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 36,
+        "old": [
+          0.6365616297839592,
+          -0.0012759087639831065
+        ],
+        "gradient": [
+          0.508992997450167,
+          -0.12608780904017913
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.508992997450167,
+          -0.12608780904017913
+        ],
+        "new": [
+          0.6238368048477051,
+          0.0018762864620213721
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.19460378179573465
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 36,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 37,
+        "old": [
+          0.6238368048477051,
+          0.0018762864620213721
+        ],
+        "gradient": [
+          0.531891576247544,
+          0.06847893902559013
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.531891576247544,
+          0.06847893902559013
+        ],
+        "new": [
+          0.6105395154415165,
+          0.00016431298638161875
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.1863793849515684
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 37,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 38,
+        "old": [
+          0.6105395154415165,
+          0.00016431298638161875
+        ],
+        "gradient": [
+          0.624782089048573,
+          0.07069166527059302
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.624782089048573,
+          0.07069166527059302
+        ],
+        "new": [
+          0.5949199632153022,
+          -0.0016029786453832069
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.176977729018736
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 38,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 39,
+        "old": [
+          0.5949199632153022,
+          -0.0016029786453832069
+        ],
+        "gradient": [
+          0.5521946985816487,
+          -0.000175817346160647
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.5521946985816487,
+          -0.000175817346160647
+        ],
+        "new": [
+          0.5811150957507609,
+          -0.0015985832117291906
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.16886015459613213
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 39,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 40,
+        "old": [
+          0.5811150957507609,
+          -0.0015985832117291906
+        ],
+        "gradient": [
+          0.6436741351474946,
+          -0.04692048608931575
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6436741351474946,
+          -0.04692048608931575
+        ],
+        "new": [
+          0.5650232423720736,
+          -0.0004255710594962968
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.1596265377639589
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 40,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 41,
+        "old": [
+          0.5650232423720736,
+          -0.0004255710594962968
+        ],
+        "gradient": [
+          0.6107007661278148,
+          -0.07044830470162809
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6107007661278148,
+          -0.07044830470162809
+        ],
+        "new": [
+          0.5497557232188782,
+          0.0013356365580444057
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.15112459723103186
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 41,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 42,
+        "old": [
+          0.5497557232188782,
+          0.0013356365580444057
+        ],
+        "gradient": [
+          0.513450338562371,
+          -0.024817423819388854
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.513450338562371,
+          -0.024817423819388854
+        ],
+        "new": [
+          0.536919464754819,
+          0.001956072153529127
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.14416038690764973
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 42,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 43,
+        "old": [
+          0.536919464754819,
+          0.001956072153529127
+        ],
+        "gradient": [
+          0.41733550019591503,
+          0.06825796961384946
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.41733550019591503,
+          0.06825796961384946
+        ],
+        "new": [
+          0.5264860772499211,
+          0.00024962291318289054
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.1385941063269989
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 43,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 44,
+        "old": [
+          0.5264860772499211,
+          0.00024962291318289054
+        ],
+        "gradient": [
+          0.47954584322964877,
+          0.0037456410045976487
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.47954584322964877,
+          0.0037456410045976487
+        ],
+        "new": [
+          0.5144974311691799,
+          0.00015598188806794933
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.13235392499158954
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 44,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 45,
+        "old": [
+          0.5144974311691799,
+          0.00015598188806794933
+        ],
+        "gradient": [
+          0.5625720970597707,
+          0.0462129364836739
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.5625720970597707,
+          0.0462129364836739
+        ],
+        "new": [
+          0.5004331287426856,
+          -0.0009993415240238982
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.1252216515890049
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 45,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 46,
+        "old": [
+          0.5004331287426856,
+          -0.0009993415240238982
+        ],
+        "gradient": [
+          0.5669716396399642,
+          -0.019841963691181345
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.5669716396399642,
+          -0.019841963691181345
+        ],
+        "new": [
+          0.48625883775168655,
+          -0.0005032924317443646
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.11822509516216977
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 46,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 47,
+        "old": [
+          0.48625883775168655,
+          -0.0005032924317443646
+        ],
+        "gradient": [
+          0.4439290065472712,
+          -0.013004745408083551
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.4439290065472712,
+          -0.013004745408083551
+        ],
+        "new": [
+          0.4751606125880048,
+          -0.00017817379654227577
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.11288896260701287
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 47,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 48,
+        "old": [
+          0.4751606125880048,
+          -0.00017817379654227577
+        ],
+        "gradient": [
+          0.3064271691922018,
+          -0.1464929852077315
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.3064271691922018,
+          -0.1464929852077315
+        ],
+        "new": [
+          0.4674999333581997,
+          0.0034841508336510116
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.10933879038011875
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 48,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 49,
+        "old": [
+          0.4674999333581997,
+          0.0034841508336510116
+        ],
+        "gradient": [
+          0.3352299721227595,
+          -0.06488317442363806
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.3352299721227595,
+          -0.06488317442363806
+        ],
+        "new": [
+          0.45911918405513075,
+          0.005106230194241963
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.10552558051770745
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 49,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "sgd",
+        "epoch": 50,
+        "old": [
+          0.45911918405513075,
+          0.005106230194241963
+        ],
+        "gradient": [
+          0.4990966067274744,
+          -0.03948560359358646
+        ],
+        "first_moment_or_velocity": [
+          0.0,
+          0.0
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.4990966067274744,
+          -0.03948560359358646
+        ],
+        "new": [
+          0.4466417688869439,
+          0.006093370284081624
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.09993008066432374
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 50,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 1,
+        "old": [
+          3.0,
+          -2.0
+        ],
+        "gradient": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "first_moment_or_velocity": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "new": [
+          2.848476414601228,
+          -0.9948000794687974
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.005044932825362
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 51,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 2,
+        "old": [
+          2.848476414601228,
+          -0.9948000794687974
+        ],
+        "gradient": [
+          2.9235215341818734,
+          -9.853944323048854
+        ],
+        "first_moment_or_velocity": [
+          5.650946071359773,
+          -27.9475428926105
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          5.650946071359773,
+          -27.9475428926105
+        ],
+        "new": [
+          2.565929111033239,
+          0.40257706516172753
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 4.102337568395064
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 52,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 3,
+        "old": [
+          2.565929111033239,
+          0.40257706516172753
+        ],
+        "gradient": [
+          2.3708255921678556,
+          3.8955527009310433
+        ],
+        "first_moment_or_velocity": [
+          7.456677056391651,
+          -21.257235902418408
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          7.456677056391651,
+          -21.257235902418408
+        ],
+        "new": [
+          2.1930952582136567,
+          1.465438860282648
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 13.142388671932144
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 53,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 4,
+        "old": [
+          2.1930952582136567,
+          1.465438860282648
+        ],
+        "gradient": [
+          2.2058792985303852,
+          14.622764343592122
+        ],
+        "first_moment_or_velocity": [
+          8.916888649282871,
+          -4.508747968584446
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          8.916888649282871,
+          -4.508747968584446
+        ],
+        "new": [
+          1.7472508257495132,
+          1.6908762587118704
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 15.82175533541844
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 54,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 5,
+        "old": [
+          1.7472508257495132,
+          1.6908762587118704
+        ],
+        "gradient": [
+          1.7455707099990843,
+          16.823458194361347
+        ],
+        "first_moment_or_velocity": [
+          9.770770494353668,
+          12.765585022635346
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          9.770770494353668,
+          12.765585022635346
+        ],
+        "new": [
+          1.2587123010318297,
+          1.0525970075801032
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 6.331980630217361
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 55,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 6,
+        "old": [
+          1.2587123010318297,
+          1.0525970075801032
+        ],
+        "gradient": [
+          1.3466520985181125,
+          10.603749269343927
+        ],
+        "first_moment_or_velocity": [
+          10.140345543436414,
+          22.092775789715738
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          10.140345543436414,
+          22.092775789715738
+        ],
+        "new": [
+          0.751695023860009,
+          -0.05204178190568376
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.2960644397675435
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 56,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 7,
+        "old": [
+          0.751695023860009,
+          -0.05204178190568376
+        ],
+        "gradient": [
+          0.7582980936161305,
+          -0.40769369836003433
+        ],
+        "first_moment_or_velocity": [
+          9.884609082708902,
+          19.47580451238413
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          9.884609082708902,
+          19.47580451238413
+        ],
+        "new": [
+          0.25746456972456383,
+          -1.0258320075248903
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.294800540644461
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 57,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 8,
+        "old": [
+          0.25746456972456383,
+          -1.0258320075248903
+        ],
+        "gradient": [
+          0.3042155039497684,
+          -10.344249321537227
+        ],
+        "first_moment_or_velocity": [
+          9.200363678387781,
+          7.183974739608491
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          9.200363678387781,
+          7.183974739608491
+        ],
+        "new": [
+          -0.20255361419482526,
+          -1.385030744505315
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.612064799436427
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 58,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 9,
+        "old": [
+          -0.20255361419482526,
+          -1.385030744505315
+        ],
+        "gradient": [
+          -0.16567853578657538,
+          -13.946195705136049
+        ],
+        "first_moment_or_velocity": [
+          8.114648774762427,
+          -7.480618439488406
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          8.114648774762427,
+          -7.480618439488406
+        ],
+        "new": [
+          -0.6082860529329466,
+          -1.0109998225308945
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.295609166883873
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 59,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 10,
+        "old": [
+          -0.6082860529329466,
+          -1.0109998225308945
+        ],
+        "gradient": [
+          -0.5204410228022194,
+          -10.114990816407571
+        ],
+        "first_moment_or_velocity": [
+          6.782742874483965,
+          -16.847547411947136
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          6.782742874483965,
+          -16.847547411947136
+        ],
+        "new": [
+          -0.9474231966571449,
+          -0.16862245193353764
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.5909730132624126
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 60,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 11,
+        "old": [
+          -0.9474231966571449,
+          -0.16862245193353764
+        ],
+        "gradient": [
+          -0.965909433011671,
+          -1.7543174737757705
+        ],
+        "first_moment_or_velocity": [
+          5.1385591540238975,
+          -16.917110144528195
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          5.1385591540238975,
+          -16.917110144528195
+        ],
+        "new": [
+          -1.2043511543583398,
+          0.6772330552928721
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 3.018453907408725
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 61,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 12,
+        "old": [
+          -1.2043511543583398,
+          0.6772330552928721
+        ],
+        "gradient": [
+          -1.0820970204909368,
+          6.756877604721842
+        ],
+        "first_moment_or_velocity": [
+          3.5426062181305706,
+          -8.468521525353534
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          3.5426062181305706,
+          -8.468521525353534
+        ],
+        "new": [
+          -1.3814814652648684,
+          1.100659131560549
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 7.011498138873294
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 62,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 13,
+        "old": [
+          -1.3814814652648684,
+          1.100659131560549
+        ],
+        "gradient": [
+          -1.4243142474811792,
+          10.971377960556667
+        ],
+        "first_moment_or_velocity": [
+          1.7640313488363344,
+          3.349708587738487
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.7640313488363344,
+          3.349708587738487
+        ],
+        "new": [
+          -1.4696830327066852,
+          0.9331737021736246
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.434049900455102
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 63,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 14,
+        "old": [
+          -1.4696830327066852,
+          0.9331737021736246
+        ],
+        "gradient": [
+          -1.4164521141513504,
+          9.368281428172653
+        ],
+        "first_moment_or_velocity": [
+          0.1711760998013505,
+          12.38301915713729
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.1711760998013505,
+          12.38301915713729
+        ],
+        "new": [
+          -1.4782418376967528,
+          0.31402274431676
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.5856508850996827
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 64,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 15,
+        "old": [
+          -1.4782418376967528,
+          0.31402274431676
+        ],
+        "gradient": [
+          -1.4369685765371538,
+          3.1833095434683885
+        ],
+        "first_moment_or_velocity": [
+          -1.2829100867159384,
+          14.32802678489195
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -1.2829100867159384,
+          14.32802678489195
+        ],
+        "new": [
+          -1.4140963333609557,
+          -0.40237859492783756
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.8093768882929533
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 65,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 16,
+        "old": [
+          -1.4140963333609557,
+          -0.40237859492783756
+        ],
+        "gradient": [
+          -1.1999315732739095,
+          -4.0644274509168365
+        ],
+        "first_moment_or_velocity": [
+          -2.354550651318254,
+          8.83079665548592
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -2.354550651318254,
+          8.83079665548592
+        ],
+        "new": [
+          -1.2963688007950431,
+          -0.8439184277021335
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 4.401277596913594
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 66,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 17,
+        "old": [
+          -1.2963688007950431,
+          -0.8439184277021335
+        ],
+        "gradient": [
+          -1.3475930737021968,
+          -8.520561549846123
+        ],
+        "first_moment_or_velocity": [
+          -3.466688659888626,
+          -0.5728445599087957
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -3.466688659888626,
+          -0.5728445599087957
+        ],
+        "new": [
+          -1.1230343678006118,
+          -0.8152761997066937
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 3.953979504671604
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 67,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 18,
+        "old": [
+          -1.1230343678006118,
+          -0.8152761997066937
+        ],
+        "gradient": [
+          -1.0614364255430622,
+          -8.039864767794848
+        ],
+        "first_moment_or_velocity": [
+          -4.1814562194428255,
+          -8.555424871712765
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.1814562194428255,
+          -8.555424871712765
+        ],
+        "new": [
+          -0.9139615568284706,
+          -0.3875049561210555
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.1684633187720666
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 68,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 19,
+        "old": [
+          -0.9139615568284706,
+          -0.3875049561210555
+        ],
+        "gradient": [
+          -0.9253563025939581,
+          -3.959065208906808
+        ],
+        "first_moment_or_velocity": [
+          -4.688666900092501,
+          -11.658947593448296
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.688666900092501,
+          -11.658947593448296
+        ],
+        "new": [
+          -0.6795282118238455,
+          0.19544242355135932
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.42186799995040114
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 69,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 20,
+        "old": [
+          -0.6795282118238455,
+          0.19544242355135932
+        ],
+        "gradient": [
+          -0.7619763333929694,
+          2.019483514296063
+        ],
+        "first_moment_or_velocity": [
+          -4.9817765434762205,
+          -8.473569319807405
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.9817765434762205,
+          -8.473569319807405
+        ],
+        "new": [
+          -0.43043938465003445,
+          0.6191208895417296
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 2.009192411263663
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 70,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 21,
+        "old": [
+          -0.43043938465003445,
+          0.6191208895417296
+        ],
+        "gradient": [
+          -0.3561139675296902,
+          6.245524322247816
+        ],
+        "first_moment_or_velocity": [
+          -4.839712856658289,
+          -1.3806880655788492
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.839712856658289,
+          -1.3806880655788492
+        ],
+        "new": [
+          -0.18845374181712,
+          0.6881552928206721
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 2.385545941587962
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 71,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 22,
+        "old": [
+          -0.18845374181712,
+          0.6881552928206721
+        ],
+        "gradient": [
+          -0.25500471254598944,
+          6.904769060513393
+        ],
+        "first_moment_or_velocity": [
+          -4.610746283538449,
+          5.662149801492429
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.610746283538449,
+          5.662149801492429
+        ],
+        "new": [
+          0.04208357235980248,
+          0.4050478027460506
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.8212041260782991
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 72,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 23,
+        "old": [
+          0.04208357235980248,
+          0.4050478027460506
+        ],
+        "gradient": [
+          0.0537521532738753,
+          4.072346887133407
+        ],
+        "first_moment_or_velocity": [
+          -4.095919501910729,
+          9.168281708476593
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -4.095919501910729,
+          9.168281708476593
+        ],
+        "new": [
+          0.24687954745533897,
+          -0.05336628267777904
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 0.044714556110099585
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 73,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 24,
+        "old": [
+          0.24687954745533897,
+          -0.05336628267777904
+        ],
+        "gradient": [
+          0.33402242525015796,
+          -0.5113032719003222
+        ],
+        "first_moment_or_velocity": [
+          -3.3523051264694987,
+          7.740150265728612
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -3.3523051264694987,
+          7.740150265728612
+        ],
+        "new": [
+          0.4144948037788139,
+          -0.44037379596420967
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.0555483720394556
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 74,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 25,
+        "old": [
+          0.4144948037788139,
+          -0.44037379596420967
+        ],
+        "gradient": [
+          0.48238616008600343,
+          -4.396980052693208
+        ],
+        "first_moment_or_velocity": [
+          -2.5346884537365453,
+          2.5691551864625435
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -2.5346884537365453,
+          2.5691551864625435
+        ],
+        "new": [
+          0.5412292264656412,
+          -0.5688315552873369
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 1.7643112292433512
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 75,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 26,
+        "old": [
+          0.5412292264656412,
+          -0.5688315552873369
+        ],
+        "gradient": [
+          0.5701411663346396,
+          -5.625186730289514
+        ],
+        "first_moment_or_velocity": [
+          -1.7110784420282512,
+          -3.312947062473225
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -1.7110784420282512,
+          -3.312947062473225
+        ],
+        "new": [
+          0.5840061875163475,
+          -0.4860078787255062
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.3515499044450214
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 76,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 27,
+        "old": [
+          0.5840061875163475,
+          -0.4860078787255062
+        ],
+        "gradient": [
+          0.4382906055307808,
+          -4.892045908890792
+        ],
+        "first_moment_or_velocity": [
+          -1.1016799922946454,
+          -7.873698265116695
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -1.1016799922946454,
+          -7.873698265116695
+        ],
+        "new": [
+          0.6115481873237136,
+          -0.28916542209758883
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.6050787993938436
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 77,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 28,
+        "old": [
+          0.6115481873237136,
+          -0.28916542209758883
+        ],
+        "gradient": [
+          0.5645109218944341,
+          -2.9555420058002224
+        ],
+        "first_moment_or_velocity": [
+          -0.4270010711707468,
+          -10.041870444405248
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -0.4270010711707468,
+          -10.041870444405248
+        ],
+        "new": [
+          0.6222232141029823,
+          -0.03811866098745764
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.2008460256617065
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 78,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 29,
+        "old": [
+          0.6222232141029823,
+          -0.03811866098745764
+        ],
+        "gradient": [
+          0.594708988980314,
+          -0.23169247875113683
+        ],
+        "first_moment_or_velocity": [
+          0.21040802492664185,
+          -9.269375878715861
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.21040802492664185,
+          -9.269375878715861
+        ],
+        "new": [
+          0.6169630134798163,
+          0.1936157359804389
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.3777569460972831
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 79,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 30,
+        "old": [
+          0.6169630134798163,
+          0.1936157359804389
+        ],
+        "gradient": [
+          0.530379901910492,
+          2.032985195263537
+        ],
+        "first_moment_or_velocity": [
+          0.7197471243444696,
+          -6.3094530955807375
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.7197471243444696,
+          -6.3094530955807375
+        ],
+        "new": [
+          0.5989693353712046,
+          0.3513520633699574
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.7966234945291439
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 80,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 31,
+        "old": [
+          0.5989693353712046,
+          0.3513520633699574
+        ],
+        "gradient": [
+          0.4306823582096241,
+          3.4800321307009963
+        ],
+        "first_moment_or_velocity": [
+          1.0784547701196467,
+          -2.1984756553216673
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.0784547701196467,
+          -2.1984756553216673
+        ],
+        "new": [
+          0.5720079661182134,
+          0.4063139547529991
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.9890517057864584
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 81,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 32,
+        "old": [
+          0.5720079661182134,
+          0.4063139547529991
+        ],
+        "gradient": [
+          0.5882832726287139,
+          4.121761780665919
+        ],
+        "first_moment_or_velocity": [
+          1.5588925657363961,
+          2.143133690876418
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.5588925657363961,
+          2.143133690876418
+        ],
+        "new": [
+          0.5330356519748034,
+          0.35273561248108865
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.7641755647001456
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 82,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 33,
+        "old": [
+          0.5330356519748034,
+          0.35273561248108865
+        ],
+        "gradient": [
+          0.6041583099540889,
+          3.606690848330879
+        ],
+        "first_moment_or_velocity": [
+          2.0071616191168453,
+          5.535511170119655
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.0071616191168453,
+          5.535511170119655
+        ],
+        "new": [
+          0.48285661149688225,
+          0.21434783322809728
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.3463002216810266
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 83,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 34,
+        "old": [
+          0.48285661149688225,
+          0.21434783322809728
+        ],
+        "gradient": [
+          0.4479841042720385,
+          2.0972431530145164
+        ],
+        "first_moment_or_velocity": [
+          2.2544295614771994,
+          7.079203206122206
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.2544295614771994,
+          7.079203206122206
+        ],
+        "new": [
+          0.42649587245995224,
+          0.037367753075042115
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.09793110946207452
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 84,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 35,
+        "old": [
+          0.42649587245995224,
+          0.037367753075042115
+        ],
+        "gradient": [
+          0.5122934605856676,
+          0.35454709826225966
+        ],
+        "first_moment_or_velocity": [
+          2.541280065915147,
+          6.725829983772245
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.541280065915147,
+          6.725829983772245
+        ],
+        "new": [
+          0.36296387081207354,
+          -0.13077799651926403
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.151385807625405
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 85,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 36,
+        "old": [
+          0.36296387081207354,
+          -0.13077799651926403
+        ],
+        "gradient": [
+          0.23539523847828134,
+          -1.4211086865929883
+        ],
+        "first_moment_or_velocity": [
+          2.5225472978019137,
+          4.632138298802032
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.5225472978019137,
+          4.632138298802032
+        ],
+        "new": [
+          0.2999001883670257,
+          -0.24658145398931486
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.34898212874871176
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 86,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 37,
+        "old": [
+          0.2999001883670257,
+          -0.24658145398931486
+        ],
+        "gradient": [
+          0.20795495976686457,
+          -2.416098465487772
+        ],
+        "first_moment_or_velocity": [
+          2.478247527788587,
+          1.7528260034340568
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.478247527788587,
+          1.7528260034340568
+        ],
+        "new": [
+          0.23794400017231102,
+          -0.2904021040751663
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.44997558386541897
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 87,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 38,
+        "old": [
+          0.23794400017231102,
+          -0.2904021040751663
+        ],
+        "gradient": [
+          0.25218657377936754,
+          -2.8349725053448864
+        ],
+        "first_moment_or_velocity": [
+          2.482609348789096,
+          -1.2574291022542352
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.482609348789096,
+          -1.2574291022542352
+        ],
+        "new": [
+          0.1758787664525836,
+          -0.25896637651881044
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.35078459108085264
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 88,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 39,
+        "old": [
+          0.1758787664525836,
+          -0.25896637651881044
+        ],
+        "gradient": [
+          0.13315350181893018,
+          -2.573809796080433
+        ],
+        "first_moment_or_velocity": [
+          2.3675019157291164,
+          -3.7054959881092446
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.3675019157291164,
+          -3.7054959881092446
+        ],
+        "new": [
+          0.11669121855935569,
+          -0.16632897681607933
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.14513506288785294
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 89,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 40,
+        "old": [
+          0.11669121855935569,
+          -0.16632897681607933
+        ],
+        "gradient": [
+          0.17925025795608934,
+          -1.6942244221328173
+        ],
+        "first_moment_or_velocity": [
+          2.3100019821122943,
+          -5.029170811431138
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.3100019821122943,
+          -5.029170811431138
+        ],
+        "new": [
+          0.058941169006548326,
+          -0.04059970653030087
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.009978711553662022
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 90,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 41,
+        "old": [
+          0.058941169006548326,
+          -0.04059970653030087
+        ],
+        "gradient": [
+          0.10461869276228947,
+          -0.47218965940967383
+        ],
+        "first_moment_or_velocity": [
+          2.1836204766633545,
+          -4.998443389697698
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          2.1836204766633545,
+          -4.998443389697698
+        ],
+        "new": [
+          0.00435065708996446,
+          0.08436137821214158
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.035593674777817205
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 91,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 42,
+        "old": [
+          0.00435065708996446,
+          0.08436137821214158
+        ],
+        "gradient": [
+          -0.03195472756654272,
+          0.8054399927215828
+        ],
+        "first_moment_or_velocity": [
+          1.9333037014304764,
+          -3.693159058006345
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.9333037014304764,
+          -3.693159058006345
+        ],
+        "new": [
+          -0.043981935445797454,
+          0.1766903546623002
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.1570646124762263
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 92,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 43,
+        "old": [
+          -0.043981935445797454,
+          0.1766903546623002
+        ],
+        "gradient": [
+          -0.16356590000470142,
+          1.8156007947015602
+        ],
+        "first_moment_or_velocity": [
+          1.5764074312827274,
+          -1.5082423575041506
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.5764074312827274,
+          -1.5082423575041506
+        ],
+        "new": [
+          -0.08339212122786564,
+          0.21439641359990397
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.23330623376394694
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 93,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 44,
+        "old": [
+          -0.08339212122786564,
+          0.21439641359990397
+        ],
+        "gradient": [
+          -0.13033235524813802,
+          2.1452135478718084
+        ],
+        "first_moment_or_velocity": [
+          1.2884343329063168,
+          0.7877954261180729
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.2884343329063168,
+          0.7877954261180729
+        ],
+        "new": [
+          -0.11560297955052357,
+          0.19470152794695214
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.19622544936486833
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 94,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 45,
+        "old": [
+          -0.11560297955052357,
+          0.19470152794695214
+        ],
+        "gradient": [
+          -0.06752831365993267,
+          1.991668397072516
+        ],
+        "first_moment_or_velocity": [
+          1.0920625859557525,
+          2.7006842805787814
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          1.0920625859557525,
+          2.7006842805787814
+        ],
+        "new": [
+          -0.1429045441994174,
+          0.1271844209324826
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.09109023901607623
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 95,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 46,
+        "old": [
+          -0.1429045441994174,
+          0.1271844209324826
+        ],
+        "gradient": [
+          -0.07636603330213877,
+          1.2619956608738838
+        ],
+        "first_moment_or_velocity": [
+          0.9064902940580385,
+          3.692611513394787
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.9064902940580385,
+          3.692611513394787
+        ],
+        "new": [
+          -0.16556680155086836,
+          0.03486913309761293
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.01978546510278754
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 96,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 47,
+        "old": [
+          -0.16556680155086836,
+          0.03486913309761293
+        ],
+        "gradient": [
+          -0.20789663275528375,
+          0.3407195098854893
+        ],
+        "first_moment_or_velocity": [
+          0.6079446318969508,
+          3.664069871940798
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.6079446318969508,
+          3.664069871940798
+        ],
+        "new": [
+          -0.18076541734829213,
+          -0.05673261370090703
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.03243101534123284
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 97,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 48,
+        "old": [
+          -0.18076541734829213,
+          -0.05673261370090703
+        ],
+        "gradient": [
+          -0.3494988607440951,
+          -0.7120373842513791
+        ],
+        "first_moment_or_velocity": [
+          0.19765130796316066,
+          2.585625500495339
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          0.19765130796316066,
+          2.585625500495339
+        ],
+        "new": [
+          -0.18570670004737114,
+          -0.1213732512132905
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.09090081977166475
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 98,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 49,
+        "old": [
+          -0.18570670004737114,
+          -0.1213732512132905
+        ],
+        "gradient": [
+          -0.3179766612828114,
+          -1.3134571948930531
+        ],
+        "first_moment_or_velocity": [
+          -0.14009048411596678,
+          1.0136057555527518
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -0.14009048411596678,
+          1.0136057555527518
+        ],
+        "new": [
+          -0.18220443794447197,
+          -0.1467133951021093
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.12422333011526862
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 99,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "momentum",
+        "epoch": 50,
+        "old": [
+          -0.18220443794447197,
+          -0.1467133951021093
+        ],
+        "gradient": [
+          -0.1422270152721283,
+          -1.5576818565570991
+        ],
+        "first_moment_or_velocity": [
+          -0.2683084509764984,
+          -0.6454366765596224
+        ],
+        "second_moment": [
+          0.0,
+          0.0
+        ],
+        "update": [
+          -0.2683084509764984,
+          -0.6454366765596224
+        ],
+        "new": [
+          -0.1754967266700595,
+          -0.13057747818811874
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 0.10065193958579591
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 100,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 1,
+        "old": [
+          3.0,
+          -2.0
+        ],
+        "gradient": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "first_moment_or_velocity": [
+          0.30304717079754434,
+          -2.010399841062405
+        ],
+        "second_moment": [
+          0.0091837587728396,
+          0.40417075209437436
+        ],
+        "update": [
+          0.9999999967001842,
+          -0.9999999995025872
+        ],
+        "new": [
+          2.950000000164991,
+          -1.9500000000248707
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 23.363750000971702
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 101,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 2,
+        "old": [
+          2.950000000164991,
+          -1.9500000000248707
+        ],
+        "gradient": [
+          3.0250451197456365,
+          -19.405943528609587
+        ],
+        "first_moment_or_velocity": [
+          0.5752469656923536,
+          -3.7499542098171235
+        ],
+        "second_moment": [
+          0.018325472990563654,
+          0.7803572255778644
+        ],
+        "update": [
+          0.9999528782156574,
+          -0.998923045423163
+        ],
+        "new": [
+          2.900002356254208,
+          -1.9000538477537126
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 22.25602995495842
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 102,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 3,
+        "old": [
+          2.900002356254208,
+          -1.9000538477537126
+        ],
+        "gradient": [
+          2.7048988373888245,
+          -19.130756428223357
+        ],
+        "first_moment_or_velocity": [
+          0.7882121528620007,
+          -5.2880344316577474
+        ],
+        "second_moment": [
+          0.025623625238080507,
+          1.1455627098682957
+        ],
+        "update": [
+          0.9947111618702065,
+          -0.9980653837221932
+        ],
+        "new": [
+          2.850266798160698,
+          -1.850150578567603
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 21.177296227218797
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 103,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 4,
+        "old": [
+          2.850266798160698,
+          -1.850150578567603
+        ],
+        "gradient": [
+          2.8630508384774265,
+          -18.53313004491039
+        ],
+        "first_moment_or_velocity": [
+          0.9956960214235434,
+          -6.612543992983012
+        ],
+        "second_moment": [
+          0.033795061716548724,
+          1.4878940564199876
+        ],
+        "update": [
+          0.9953417479650283,
+          -0.9962185898121051
+        ],
+        "new": [
+          2.8004997107624465,
+          -1.8003396490769976
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 20.12751357518371
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 104,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 5,
+        "old": [
+          2.8004997107624465,
+          -1.8003396490769976
+        ],
+        "gradient": [
+          2.798819595012018,
+          -18.088700883527334
+        ],
+        "first_moment_or_velocity": [
+          1.176008378782391,
+          -7.760159682037445
+        ],
+        "second_moment": [
+          0.04159465778025541,
+          1.8136072620172903
+        ],
+        "update": [
+          0.9946672827007907,
+          -0.9939973599598371
+        ],
+        "new": [
+          2.750766346627407,
+          -1.7506397810790058
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 19.107055962350692
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 105,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 6,
+        "old": [
+          2.750766346627407,
+          -1.7506397810790058
+        ],
+        "gradient": [
+          2.8387061441136896,
+          -17.428618617247164
+        ],
+        "first_moment_or_velocity": [
+          1.3422781553155207,
+          -8.727005575558417
+        ],
+        "second_moment": [
+          0.049611315695103964,
+          2.115550401660727
+        ],
+        "update": [
+          0.9949944695973947,
+          -0.9906541956725706
+        ],
+        "new": [
+          2.701016623147537,
+          -1.7011070712953773
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 18.116571739315344
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 106,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 7,
+        "old": [
+          2.701016623147537,
+          -1.7011070712953773
+        ],
+        "gradient": [
+          2.7076196929036587,
+          -16.89834659225697
+        ],
+        "first_moment_or_velocity": [
+          1.4788123090743346,
+          -9.544139677228273
+        ],
+        "second_moment": [
+          0.05689290878080856,
+          2.3989889688111092
+        ],
+        "update": [
+          0.9927919697976986,
+          -0.9867268148697068
+        ],
+        "new": [
+          2.6513770246576525,
+          -1.651770730551892
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 17.15663279498089
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 107,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 8,
+        "old": [
+          2.6513770246576525,
+          -1.651770730551892
+        ],
+        "gradient": [
+          2.698127958882857,
+          -16.603636551807245
+        ],
+        "first_moment_or_velocity": [
+          1.600743874055187,
+          -10.25008936468617
+        ],
+        "second_moment": [
+          0.06411591035453312,
+          2.6722707265868078
+        ],
+        "update": [
+          0.991072386592025,
+          -0.9830007742737192
+        ],
+        "new": [
+          2.601823405328051,
+          -1.602620691838206
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 16.226707925796276
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 108,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 9,
+        "old": [
+          2.601823405328051,
+          -1.602620691838206
+        ],
+        "gradient": [
+          2.638698483736301,
+          -16.12209517846496
+        ],
+        "first_moment_or_velocity": [
+          1.7045393350232985,
+          -10.83728994606405
+        ],
+        "second_moment": [
+          0.07101452413225084,
+          2.929520408803704
+        ],
+        "update": [
+          0.9886075537355774,
+          -0.9786173644257014
+        ],
+        "new": [
+          2.5523930276412723,
+          -1.553689823616921
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 15.327115423829785
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 109,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 10,
+        "old": [
+          2.5523930276412723,
+          -1.553689823616921
+        ],
+        "gradient": [
+          2.6402380577719997,
+          -15.541890827267835
+        ],
+        "first_moment_or_velocity": [
+          1.7981092072981686,
+          -11.30775003418443
+        ],
+        "second_moment": [
+          0.07791436660982626,
+          3.1681412588816125
+        ],
+        "update": [
+          0.9868134992909815,
+          -0.9731991510576393
+        ],
+        "new": [
+          2.503052352676723,
+          -1.505029866064039
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 14.458210028843936
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 110,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 11,
+        "old": [
+          2.503052352676723,
+          -1.505029866064039
+        ],
+        "gradient": [
+          2.4845661163221973,
+          -15.118391615080784
+        ],
+        "first_moment_or_velocity": [
+          1.8667548982005715,
+          -11.688814192274066
+        ],
+        "second_moment": [
+          0.0840095210295928,
+          3.393538882649676
+        ],
+        "update": [
+          0.9819518353552311,
+          -0.9674113592625861
+        ],
+        "new": [
+          2.4539547609089616,
+          -1.4566592981009099
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 13.620228538013055
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 111,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 12,
+        "old": [
+          2.4539547609089616,
+          -1.4566592981009099
+        ],
+        "gradient": [
+          2.5762088947763644,
+          -14.582045929215978
+        ],
+        "first_moment_or_velocity": [
+          1.9377002978581508,
+          -11.978137365968259
+        ],
+        "second_moment": [
+          0.09056236377808807,
+          3.6027814072487905
+        ],
+        "update": [
+          0.980268814085587,
+          -0.9607331789476596
+        ],
+        "new": [
+          2.4049413202046823,
+          -1.4086226391535268
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 12.812960074493155
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 112,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 13,
+        "old": [
+          2.4049413202046823,
+          -1.4086226391535268
+        ],
+        "gradient": [
+          2.3621085379883717,
+          -14.121439746584091
+        ],
+        "first_moment_or_velocity": [
+          1.9801411218711729,
+          -12.192467604029842
+        ],
+        "second_moment": [
+          0.09605135815954755,
+          3.7985936863579464
+        ],
+        "update": [
+          0.9738315858200225,
+          -0.953497721044264
+        ],
+        "new": [
+          2.356249740913681,
+          -1.3609477531013137
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 12.036850354135467
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 113,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 14,
+        "old": [
+          2.356249740913681,
+          -1.3609477531013137
+        ],
+        "gradient": [
+          2.409480659469016,
+          -13.57293312457673
+        ],
+        "first_moment_or_velocity": [
+          2.023075075630957,
+          -12.330514156084531
+        ],
+        "second_moment": [
+          0.10176090384974325,
+          3.9790196062758207
+        ],
+        "update": [
+          0.9698175908868005,
+          -0.9452826427158811
+        ],
+        "new": [
+          2.307758861369341,
+          -1.3136836209655196
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 11.291698761079754
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 114,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 15,
+        "old": [
+          2.307758861369341,
+          -1.3136836209655196
+        ],
+        "gradient": [
+          2.3490321225289397,
+          -13.093754109354409
+        ],
+        "first_moment_or_velocity": [
+          2.0556707803207552,
+          -12.40683815141152
+        ],
+        "second_moment": [
+          0.10717709485856633,
+          4.14648698334578
+        ],
+        "update": [
+          0.9650490597025463,
+          -0.9364137553188866
+        ],
+        "new": [
+          2.2595064083842136,
+          -1.2668629331995753
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 10.577393062339823
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 115,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 16,
+        "old": [
+          2.2595064083842136,
+          -1.2668629331995753
+        ],
+        "gradient": [
+          2.4736711684712596,
+          -12.709270833634214
+        ],
+        "first_moment_or_velocity": [
+          2.097470819135806,
+          -12.43708141963379
+        ],
+        "second_moment": [
+          0.11318896681343373,
+          4.3038660614851
+        ],
+        "update": [
+          0.9643398628962655,
+          -0.9273108580905489
+        ],
+        "new": [
+          2.2112894152394005,
+          -1.2204973902950478
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.892969837560017
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 116,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 17,
+        "old": [
+          2.2112894152394005,
+          -1.2204973902950478
+        ],
+        "gradient": [
+          2.160065142332247,
+          -12.286351175775266
+        ],
+        "first_moment_or_velocity": [
+          2.10373025145545,
+          -12.422008395247937
+        ],
+        "second_moment": [
+          0.11774165926573912,
+          4.450516620638089
+        ],
+        "update": [
+          0.9555425822933247,
+          -0.9177231253017275
+        ],
+        "new": [
+          2.1635122861247345,
+          -1.1746112340299615
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.238950461653282
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 117,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 18,
+        "old": [
+          2.1635122861247345,
+          -1.1746112340299615
+        ],
+        "gradient": [
+          2.225110228382284,
+          -11.633215111027525
+        ],
+        "first_moment_or_velocity": [
+          2.1158682491481335,
+          -12.343129066825897
+        ],
+        "second_moment": [
+          0.12257503313492484,
+          4.58139779783689
+        ],
+        "update": [
+          0.949969238875578,
+          -0.9064590742764086
+        ],
+        "new": [
+          2.1160138241809556,
+          -1.129288280316141
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 8.615217352359391
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 118,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 19,
+        "old": [
+          2.1160138241809556,
+          -1.129288280316141
+        ],
+        "gradient": [
+          2.104619078415468,
+          -11.376898450857663
+        ],
+        "first_moment_or_velocity": [
+          2.114743332074867,
+          -12.246506005229074
+        ],
+        "second_moment": [
+          0.1268818795670203,
+          4.70625021840018
+        ],
+        "update": [
+          0.9419097144490103,
+          -0.8956247939784316
+        ],
+        "new": [
+          2.0689183384585053,
+          -1.0845070406172195
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 8.020989151346548
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 119,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 20,
+        "old": [
+          2.0689183384585053,
+          -1.0845070406172195
+        ],
+        "gradient": [
+          1.9864702168893813,
+          -10.780011127389724
+        ],
+        "first_moment_or_velocity": [
+          2.1019160205563185,
+          -12.09985651744514
+        ],
+        "second_moment": [
+          0.1307010616100418,
+          4.817752608088426
+        ],
+        "update": [
+          0.93159384903453,
+          -0.8833011255141077
+        ],
+        "new": [
+          2.0223386460067787,
+          -1.040341984341514
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 7.45648402148446
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 120,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 21,
+        "old": [
+          2.0223386460067787,
+          -1.040341984341514
+        ],
+        "gradient": [
+          2.0966640631271227,
+          -10.34910441658462
+        ],
+        "first_moment_or_velocity": [
+          2.1013908248133992,
+          -11.924781307359089
+        ],
+        "second_moment": [
+          0.1349663607420405,
+          4.920038817705708
+        ],
+        "update": [
+          0.9261081451972165,
+          -0.8704298998562379
+        ],
+        "new": [
+          1.976033238746918,
+          -0.9968204893487022
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 6.920609120243247
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 121,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 22,
+        "old": [
+          1.976033238746918,
+          -0.9968204893487022
+        ],
+        "gradient": [
+          1.9094822680180485,
+          -9.94498876118035
+        ],
+        "first_moment_or_velocity": [
+          2.0821999691338644,
+          -11.726802052741215
+        ],
+        "second_moment": [
+          0.1384775169131738,
+          5.014021580348006
+        ],
+        "update": [
+          0.9157787475917294,
+          -0.8571251827714733
+        ],
+        "new": [
+          1.9302443013673314,
+          -0.9539642302101284
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 6.413160294082543
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 122,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 23,
+        "old": [
+          1.9302443013673314,
+          -0.9539642302101284
+        ],
+        "gradient": [
+          1.9419128822814042,
+          -9.517773442428384
+        ],
+        "first_moment_or_velocity": [
+          2.068171260448618,
+          -11.505899191709933
+        ],
+        "second_moment": [
+          0.1421100650386311,
+          5.099595570069052
+        ],
+        "update": [
+          0.9079416516972704,
+          -0.8432115729727192
+        ],
+        "new": [
+          1.8848472187824679,
+          -0.9118036515614925
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.933254014080361
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 123,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 24,
+        "old": [
+          1.8848472187824679,
+          -0.9118036515614925
+        ],
+        "gradient": [
+          1.971990096577287,
+          -9.095676960737457
+        ],
+        "first_moment_or_velocity": [
+          2.0585531440614853,
+          -11.264876968612684
+        ],
+        "second_moment": [
+          0.14585669991459135,
+          5.1772273138730736
+        ],
+        "update": [
+          0.9022215780922025,
+          -0.828690109382
+        ],
+        "new": [
+          1.8397361398778578,
+          -0.8703691460923925
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.480026784534342
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 124,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 25,
+        "old": [
+          1.8397361398778578,
+          -0.8703691460923925
+        ],
+        "gradient": [
+          1.9076274961850472,
+          -8.696933553975034
+        ],
+        "first_moment_or_velocity": [
+          2.0434605792738414,
+          -11.00808262714892
+        ],
+        "second_moment": [
+          0.14934988587887799,
+          5.247686739801457
+        ],
+        "update": [
+          0.895336032365638,
+          -0.8136731356371564
+        ],
+        "new": [
+          1.794969338259576,
+          -0.8296854893105347
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.052847518508316
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 125,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 26,
+        "old": [
+          1.794969338259576,
+          -0.8296854893105347
+        ],
+        "gradient": [
+          1.8238812781285743,
+          -8.233726070521492
+        ],
+        "first_moment_or_velocity": [
+          2.0215026491593147,
+          -10.730646971486177
+        ],
+        "second_moment": [
+          0.15252707890970701,
+          5.3102332980660405
+        ],
+        "update": [
+          0.8867181188966425,
+          -0.797726193361762
+        ],
+        "new": [
+          1.7728013852871598,
+          -0.8097423344764906
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.84982561705522
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 126,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 27,
+        "old": [
+          1.7728013852871598,
+          -0.8097423344764906
+        ],
+        "gradient": [
+          1.6270858033015931,
+          -8.129390466400636
+        ],
+        "first_moment_or_velocity": [
+          1.9820609645735425,
+          -10.470521320977625
+        ],
+        "second_moment": [
+          0.15502196004210292,
+          5.37101005412318
+        ],
+        "update": [
+          0.8725748280525313,
+          -0.7831097083354069
+        ],
+        "new": [
+          1.7509870145858466,
+          -0.7901645917681054
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.654778173044411
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 127,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 28,
+        "old": [
+          1.7509870145858466,
+          -0.7901645917681054
+        ],
+        "gradient": [
+          1.7039497491565672,
+          -7.965533702505388
+        ],
+        "first_moment_or_velocity": [
+          1.9542498430318451,
+          -10.2200225591304
+        ],
+        "second_moment": [
+          0.15777038282971154,
+          5.429088771234806
+        ],
+        "update": [
+          0.8629100901113171,
+          -0.7692837978540212
+        ],
+        "new": [
+          1.7294142623330637,
+          -0.7709324968217548
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.467121418659632
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 128,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 29,
+        "old": [
+          1.7294142623330637,
+          -0.7709324968217548
+        ],
+        "gradient": [
+          1.7019000372103954,
+          -7.559830837094108
+        ],
+        "first_moment_or_velocity": [
+          1.9290148624497,
+          -9.954003386926772
+        ],
+        "second_moment": [
+          0.16050907618353857,
+          5.48081072474905
+        ],
+        "update": [
+          0.8544842422313748,
+          -0.7545598027384647
+        ],
+        "new": [
+          1.7080521562772795,
+          -0.7520685017532932
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.286756240928948
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 129,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 30,
+        "old": [
+          1.7080521562772795,
+          -0.7520685017532932
+        ],
+        "gradient": [
+          1.6214690447079552,
+          -7.4238571820737835
+        ],
+        "first_moment_or_velocity": [
+          1.8982602806755255,
+          -9.700988766441473
+        ],
+        "second_moment": [
+          0.16297772897030116,
+          5.530443569484129
+        ],
+        "update": [
+          0.8443490899347895,
+          -0.7407410800601402
+        ],
+        "new": [
+          1.6869434290289098,
+          -0.7335499747517897
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.113366893663665
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 130,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 31,
+        "old": [
+          1.6869434290289098,
+          -0.7335499747517897
+        ],
+        "gradient": [
+          1.5186564518673293,
+          -7.368988250516474
+        ],
+        "first_moment_or_velocity": [
+          1.860299897794706,
+          -9.467788714848972
+        ],
+        "second_moment": [
+          0.16512106866012913,
+          5.5792151137508945
+        ],
+        "update": [
+          0.8317752451817161,
+          -0.7282597035232276
+        ],
+        "new": [
+          1.666149047899367,
+          -0.715343482163709
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.946607812278487
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 131,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 32,
+        "old": [
+          1.666149047899367,
+          -0.715343482163709
+        ],
+        "gradient": [
+          1.6824243544098676,
+          -7.094812588501162
+        ],
+        "first_moment_or_velocity": [
+          1.8425123434562223,
+          -9.230491102214192
+        ],
+        "second_moment": [
+          0.16778649929978046,
+          5.623972264303098
+        ],
+        "update": [
+          0.8268429378142663,
+          -0.7154748072865889
+        ],
+        "new": [
+          1.6454779744540105,
+          -0.6974566119815443
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.7860275101905088
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 132,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 33,
+        "old": [
+          1.6454779744540105,
+          -0.6974566119815443
+        ],
+        "gradient": [
+          1.7166006324332959,
+          -6.895231396295451
+        ],
+        "first_moment_or_velocity": [
+          1.8299211723539297,
+          -8.996965131622318
+        ],
+        "second_moment": [
+          0.17056543053175108,
+          5.6658925080472535
+        ],
+        "update": [
+          0.8239681455110247,
+          -0.7028868544376714
+        ],
+        "new": [
+          1.6248787708162349,
+          -0.6798844406206025
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.6313297729145866
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 133,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 34,
+        "old": [
+          1.6248787708162349,
+          -0.6798844406206025
+        ],
+        "gradient": [
+          1.5900062635913912,
+          -6.845079585472482
+        ],
+        "first_moment_or_velocity": [
+          1.805929681477676,
+          -8.781776577007335
+        ],
+        "second_moment": [
+          0.17292298501947917,
+          5.707081730070658
+        ],
+        "update": [
+          0.816939297767127,
+          -0.6914975615154503
+        ],
+        "new": [
+          1.6044552883720566,
+          -0.6625970015827163
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.48231231872456
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 134,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 35,
+        "old": [
+          1.6044552883720566,
+          -0.6625970015827163
+        ],
+        "gradient": [
+          1.690252876497772,
+          -6.645100448315324
+        ],
+        "first_moment_or_velocity": [
+          1.7943620009796857,
+          -8.568108964138135
+        ],
+        "second_moment": [
+          0.1756070168209687,
+          5.745532008308787
+        ],
+        "update": [
+          0.8147048970646735,
+          -0.6801129653066302
+        ],
+        "new": [
+          1.5840876659454397,
+          -0.6455941774500505
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.338626076487272
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 135,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 36,
+        "old": [
+          1.5840876659454397,
+          -0.6455941774500505
+        ],
+        "gradient": [
+          1.4565190336116476,
+          -6.569270495900854
+        ],
+        "first_moment_or_velocity": [
+          1.7605777042428818,
+          -8.368225117314406
+        ],
+        "second_moment": [
+          0.17755285749942074,
+          5.782941791148792
+        ],
+        "update": [
+          0.8039854982986124,
+          -0.6696005422604853
+        ],
+        "new": [
+          1.5639880284879744,
+          -0.6288541638935384
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.2003170738580566
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 136,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 37,
+        "old": [
+          1.5639880284879744,
+          -0.6288541638935384
+        ],
+        "gradient": [
+          1.4720427998878132,
+          -6.238825564530008
+        ],
+        "first_moment_or_velocity": [
+          1.7317242138073752,
+          -8.155285162035966
+        ],
+        "second_moment": [
+          0.17954221464662284,
+          5.816081793782276
+        ],
+        "update": [
+          0.7952325391744058,
+          -0.6579950126206472
+        ],
+        "new": [
+          1.5441072150086141,
+          -0.6124042885780222
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.067328609064597
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 137,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 38,
+        "old": [
+          1.5441072150086141,
+          -0.6124042885780222
+        ],
+        "gradient": [
+          1.5583497886156708,
+          -6.054994350373445
+        ],
+        "first_moment_or_velocity": [
+          1.7143867712882048,
+          -7.945256080869714
+        ],
+        "second_moment": [
+          0.18179112649565474,
+          5.846928668571548
+        ],
+        "update": [
+          0.7910543166316863,
+          -0.6464394341751989
+        ],
+        "new": [
+          1.524330857092822,
+          -0.5962433027236422
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.9393226611566527
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 138,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 39,
+        "old": [
+          1.524330857092822,
+          -0.5962433027236422
+        ],
+        "gradient": [
+          1.4816055924591687,
+          -5.9465790581287505
+        ],
+        "first_moment_or_velocity": [
+          1.6911086534053013,
+          -7.745388378595618
+        ],
+        "second_moment": [
+          0.18380449050076536,
+          5.876443542397552
+        ],
+        "update": [
+          0.7845188520891258,
+          -0.6354711640217673
+        ],
+        "new": [
+          1.5047178857905938,
+          -0.5803565236230981
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.816156430468495
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 139,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 40,
+        "old": [
+          1.5047178857905938,
+          -0.5803565236230981
+        ],
+        "gradient": [
+          1.5672769251873275,
+          -5.834499890203004
+        ],
+        "first_moment_or_velocity": [
+          1.6787254805835041,
+          -7.554299529756356
+        ],
+        "second_moment": [
+          0.18607704297048924,
+          5.904608487823934
+        ],
+        "update": [
+          0.782363245909819,
+          -0.6249910590107339
+        ],
+        "new": [
+          1.4851588046428483,
+          -0.5647317471478297
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.697458068687289
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 140,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 41,
+        "old": [
+          1.4851588046428483,
+          -0.5647317471478297
+        ],
+        "gradient": [
+          1.5308363283985895,
+          -5.713510065584963
+        ],
+        "first_moment_or_velocity": [
+          1.6639365653650129,
+          -7.370220583339217
+        ],
+        "second_moment": [
+          0.1882344257918636,
+          5.9313480766056506
+        ],
+        "update": [
+          0.7792294621529938,
+          -0.6148680235413708
+        ],
+        "new": [
+          1.4656780680890236,
+          -0.5493600465592954
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.583088403416742
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 141,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 42,
+        "old": [
+          1.4656780680890236,
+          -0.5493600465592954
+        ],
+        "gradient": [
+          1.4293726834325164,
+          -5.531774254992786
+        ],
+        "first_moment_or_velocity": [
+          1.6404801771717634,
+          -7.186375950504574
+        ],
+        "second_moment": [
+          0.19008929763421484,
+          5.9560172549372465
+        ],
+        "update": [
+          0.7725204637482567,
+          -0.6045744645695055
+        ],
+        "new": [
+          1.4463650564953172,
+          -0.5342456849450578
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.4730781977374208
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 142,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 43,
+        "old": [
+          1.4463650564953172,
+          -0.5342456849450578
+        ],
+        "gradient": [
+          1.3267810919364131,
+          -5.293759601372019
+        ],
+        "first_moment_or_velocity": [
+          1.6091102686482284,
+          -6.997114315591318
+        ],
+        "second_moment": [
+          0.1916595564025006,
+          5.978085128399428
+        ],
+        "update": [
+          0.7624549499392391,
+          -0.5936514660072736
+        ],
+        "new": [
+          1.4273036827468362,
+          -0.519404398294876
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.367502546231651
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 143,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 44,
+        "old": [
+          1.4273036827468362,
+          -0.519404398294876
+        ],
+        "gradient": [
+          1.3803634487265637,
+          -5.192794571075991
+        ],
+        "first_moment_or_velocity": [
+          1.5862355866560618,
+          -6.816682341139786
+        ],
+        "second_moment": [
+          0.1933733000966784,
+          5.999072158728425
+        ],
+        "update": [
+          0.7559177136910145,
+          -0.5832249613978371
+        ],
+        "new": [
+          1.4084057399045609,
+          -0.50482377425993
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.2660385793882605
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 144,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 45,
+        "old": [
+          1.4084057399045609,
+          -0.50482377425993
+        ],
+        "gradient": [
+          1.4564804057951517,
+          -5.003584624996305
+        ],
+        "first_moment_or_velocity": [
+          1.5732600685699707,
+          -6.635372569525439
+        ],
+        "second_moment": [
+          0.19530126196904696,
+          6.018108945669195
+        ],
+        "update": [
+          0.7535292170387571,
+          -0.572515689918525
+        ],
+        "new": [
+          1.389567509478592,
+          -0.49051088201196685
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.168453558560057
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 145,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 46,
+        "old": [
+          1.389567509478592,
+          -0.49051088201196685
+        ],
+        "gradient": [
+          1.4561060203758707,
+          -4.914957368570611
+        ],
+        "first_moment_or_velocity": [
+          1.5615446637505608,
+          -6.463331049429956
+        ],
+        "second_moment": [
+          0.19722620544965278,
+          6.036247642658393
+        ],
+        "update": [
+          0.7516347273324361,
+          -0.5623511848945217
+        ],
+        "new": [
+          1.370776641295281,
+          -0.4764521023896038
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.0745473295177534
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 146,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 47,
+        "old": [
+          1.370776641295281,
+          -0.4764521023896038
+        ],
+        "gradient": [
+          1.3284468100908657,
+          -4.772492844986678
+        ],
+        "first_moment_or_velocity": [
+          1.5382348783845914,
+          -6.294247228985628
+        ],
+        "second_moment": [
+          0.1987937501714437,
+          6.052988082971184
+        ],
+        "update": [
+          0.7446883237594784,
+          -0.5522200143693988
+        ],
+        "new": [
+          1.352159433201294,
+          -0.46264660203036884
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.9843769582488546
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 147,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 48,
+        "old": [
+          1.352159433201294,
+          -0.46264660203036884
+        ],
+        "gradient": [
+          1.183425989805491,
+          -4.771177267545997
+        ],
+        "first_moment_or_velocity": [
+          1.5027539895266815,
+          -6.141940232841665
+        ],
+        "second_moment": [
+          0.19999545349461936,
+          6.06969922740656
+        ],
+        "update": [
+          0.7322947094014792,
+          -0.5432879475364152
+        ],
+        "new": [
+          1.3338520654662571,
+          -0.44906440334195846
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.8978748580186457
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 148,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 49,
+        "old": [
+          1.3338520654662571,
+          -0.44906440334195846
+        ],
+        "gradient": [
+          1.2015821042308168,
+          -4.590368716179733
+        ],
+        "first_moment_or_velocity": [
+          1.472636800997095,
+          -5.9867830811754725
+        ],
+        "second_moment": [
+          0.2012392575943325,
+          6.084701013129635
+        ],
+        "update": [
+          0.722169309278877,
+          -0.5339168594630278
+        ],
+        "new": [
+          1.3157978327342852,
+          -0.43571648185538275
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.8149062311162814
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 149,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adam",
+        "epoch": 50,
+        "old": [
+          1.3157978327342852,
+          -0.43571648185538275
+        ],
+        "gradient": [
+          1.355775255406629,
+          -4.4477127240898335
+        ],
+        "first_moment_or_velocity": [
+          1.4609506464380484,
+          -5.832876045466909
+        ],
+        "second_moment": [
+          0.2028761448799111,
+          6.098398460592536
+        ],
+        "update": [
+          0.7201931067870438,
+          -0.5244495990083178
+        ],
+        "new": [
+          1.2977930050646092,
+          -0.4226052418801748
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.7351092943203195
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 150,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 1,
+        "old": [
+          3.0,
+          -2.0
+        ],
+        "gradient": [
+          3.030471707975443,
+          -20.10399841062405
+        ],
+        "first_moment_or_velocity": [
+          0.30304717079754434,
+          -2.010399841062405
+        ],
+        "second_moment": [
+          0.0091837587728396,
+          0.40417075209437436
+        ],
+        "update": [
+          0.9999999967001842,
+          -0.9999999995025872
+        ],
+        "new": [
+          2.948500000164991,
+          -1.9490000000248708
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 23.33983112597121
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 151,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 2,
+        "old": [
+          2.948500000164991,
+          -1.9490000000248708
+        ],
+        "gradient": [
+          3.0235451197456364,
+          -19.39594352860959
+        ],
+        "first_moment_or_velocity": [
+          0.5750969656923536,
+          -3.7489542098171236
+        ],
+        "second_moment": [
+          0.018316400105204418,
+          0.7799692067072922
+        ],
+        "update": [
+          0.9999396971151663,
+          -0.9989050375286077
+        ],
+        "new": [
+          2.89702876530915,
+          -1.898080248148428
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 22.20993097557032
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 152,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 3,
+        "old": [
+          2.89702876530915,
+          -1.898080248148428
+        ],
+        "gradient": [
+          2.7019252464437664,
+          -19.11102043217051
+        ],
+        "first_moment_or_velocity": [
+          0.7877797937674949,
+          -5.285160832052462
+        ],
+        "second_moment": [
+          0.025598483742469424,
+          1.1444203394594235
+        ],
+        "update": [
+          0.9946536205412025,
+          -0.9980207634997673
+        ],
+        "new": [
+          2.845847569899435,
+          -1.8472301698493654
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 21.110720697559834
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 153,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 4,
+        "old": [
+          2.845847569899435,
+          -1.8472301698493654
+        ],
+        "gradient": [
+          2.8586316102161637,
+          -18.50392595772801
+        ],
+        "first_moment_or_velocity": [
+          0.9948649754123617,
+          -6.607037344620017
+        ],
+        "second_moment": [
+          0.033744659941654015,
+          1.4856711949690444
+        ],
+        "update": [
+          0.9952534323924436,
+          -0.9961333531320299
+        ],
+        "new": [
+          2.7946619744948635,
+          -1.796499887107839
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 20.042126997736155
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 154,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 5,
+        "old": [
+          2.7946619744948635,
+          -1.796499887107839
+        ],
+        "gradient": [
+          2.792981858744435,
+          -18.050303263835747
+        ],
+        "first_moment_or_velocity": [
+          1.174676663745569,
+          -7.7513639365415905
+        ],
+        "second_moment": [
+          0.041511662944987884,
+          1.8099989716905147
+        ],
+        "update": [
+          0.9945336228405899,
+          -0.9938598814950863
+        ],
+        "new": [
+          2.7435379623655867,
+          -1.7459086430895308
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 19.00448522554419
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 155,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 6,
+        "old": [
+          2.7435379623655867,
+          -1.7459086430895308
+        ],
+        "gradient": [
+          2.8314777598518694,
+          -17.381307237352413
+        ],
+        "first_moment_or_velocity": [
+          1.3403567733561992,
+          -8.714358266622673
+        ],
+        "second_moment": [
+          0.04948741758657866,
+          2.110298813998064
+        ],
+        "update": [
+          0.9948131889684335,
+          -0.9904486204734392
+        ],
+        "new": [
+          2.692425533935982,
+          -1.6955132577443142
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 17.998403663828917
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 156,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 7,
+        "old": [
+          2.692425533935982,
+          -1.6955132577443142
+        ],
+        "gradient": [
+          2.6990286036921036,
+          -16.842408456746337
+        ],
+        "first_moment_or_velocity": [
+          1.4762239563897896,
+          -9.527163285635039
+        ],
+        "second_moment": [
+          0.05672268557254023,
+          2.3918552378079463
+        ],
+        "update": [
+          0.9925402436549484,
+          -0.98643945022189
+        ],
+        "new": [
+          2.641452308986267,
+          -1.6453435286043474
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 17.024411785925462
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 157,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 8,
+        "old": [
+          2.641452308986267,
+          -1.6453435286043474
+        ],
+        "gradient": [
+          2.6882032432114715,
+          -16.539364532331795
+        ],
+        "first_moment_or_velocity": [
+          1.597421885071958,
+          -10.228383410304716
+        ],
+        "second_moment": [
+          0.06389239956378037,
+          2.663013961703493
+        ],
+        "update": [
+          0.9907440311423538,
+          -0.9826225189389669
+        ],
+        "new": [
+          2.590594381274656,
+          -1.5953897308930969
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 16.08193159134165
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 158,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 9,
+        "old": [
+          2.590594381274656,
+          -1.5953897308930969
+        ],
+        "gradient": [
+          2.627469459682906,
+          -16.04978556901387
+        ],
+        "first_moment_or_velocity": [
+          1.7004266425330528,
+          -10.81052362617563
+        ],
+        "second_moment": [
+          0.07073210292578297,
+          2.9179465645531155
+        ],
+        "update": [
+          0.9881892000762522,
+          -0.978134442273628
+        ],
+        "new": [
+          2.5398896240802062,
+          -1.545685313913969
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 15.171235099501772
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 159,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 10,
+        "old": [
+          2.5398896240802062,
+          -1.545685313913969
+        ],
+        "gradient": [
+          2.6277346542109337,
+          -15.461845730238316
+        ],
+        "first_moment_or_velocity": [
+          1.7931574437008408,
+          -11.2756558365819
+        ],
+        "second_moment": [
+          0.07756636023579824,
+          3.1540972913742515
+        ],
+        "update": [
+          0.9863010743653755,
+          -0.9725950600547588
+        ],
+        "new": [
+          2.4893046255498974,
+          -1.4962827182542742
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 14.292628624124056
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 160,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 11,
+        "old": [
+          2.4893046255498974,
+          -1.4962827182542742
+        ],
+        "gradient": [
+          2.4708183891953714,
+          -15.030920136983136
+        ],
+        "first_moment_or_velocity": [
+          1.8609235382502938,
+          -11.651182266622024
+        ],
+        "second_moment": [
+          0.08359373738794845,
+          3.3768717542472424
+        ],
+        "update": [
+          0.9813158169131002,
+          -0.9666735926689656
+        ],
+        "new": [
+          2.4389941823914674,
+          -1.4472008972616988
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 13.44629849604504
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 161,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 12,
+        "old": [
+          2.4389941823914674,
+          -1.4472008972616988
+        ],
+        "gradient": [
+          2.5612483162588706,
+          -14.487461920823867
+        ],
+        "first_moment_or_velocity": [
+          1.9309560160511514,
+          -11.93481023204221
+        ],
+        "second_moment": [
+          0.0900701365880994,
+          3.583381435400317
+        ],
+        "update": [
+          0.9795225214147923,
+          -0.9598457686789715
+        ],
+        "new": [
+          2.388798559229532,
+          -1.3984850083791194
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 12.631980871594273
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 162,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 13,
+        "old": [
+          2.388798559229532,
+          -1.3984850083791194
+        ],
+        "gradient": [
+          2.3459657770132214,
+          -14.020063438840017
+        ],
+        "first_moment_or_velocity": [
+          1.9724569921473585,
+          -12.143335552721991
+        ],
+        "second_moment": [
+          0.09548362187842854,
+          3.776360232794015
+        ],
+        "update": [
+          0.9729321824670558,
+          -0.9524468683323808
+        ],
+        "new": [
+          2.3389575508265645,
+          -1.3501634224583108
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 11.850067549005995
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 163,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 14,
+        "old": [
+          2.3389575508265645,
+          -1.3501634224583108
+        ],
+        "gradient": [
+          2.3921884693818996,
+          -13.4650898181467
+        ],
+        "first_moment_or_velocity": [
+          2.0144301398708127,
+          -12.275510979264462
+        ],
+        "second_moment": [
+          0.10111070392959383,
+          3.953892516371979
+        ],
+        "update": [
+          0.9687733410371383,
+          -0.9440514994341513
+        ],
+        "new": [
+          2.2893494049992946,
+          -1.3022857657753741
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 11.100301427791074
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 164,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 15,
+        "old": [
+          2.2893494049992946,
+          -1.3022857657753741
+        ],
+        "gradient": [
+          2.3306226661588934,
+          -12.979775557452953
+        ],
+        "first_moment_or_velocity": [
+          2.046049392499621,
+          -12.345937437083311
+        ],
+        "second_moment": [
+          0.10644139523767782,
+          4.1184131973774605
+        ],
+        "update": [
+          0.963846009806239,
+          -0.9349877789360863
+        ],
+        "new": [
+          2.240012429806483,
+          -1.2548852339456822
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 10.38251259471832
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 165,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 16,
+        "old": [
+          2.240012429806483,
+          -1.2548852339456822
+        ],
+        "gradient": [
+          2.454177189893529,
+          -12.589493841095283
+        ],
+        "first_moment_or_velocity": [
+          2.0868621722390115,
+          -12.370293077484508
+        ],
+        "second_moment": [
+          0.11235793952183384,
+          4.272790139355059
+        ],
+        "update": [
+          0.9630040722644978,
+          -0.925679080170365
+        ],
+        "new": [
+          2.190742219978355,
+          -1.2079738373201911
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.695679695448183
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 166,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 17,
+        "old": [
+          2.190742219978355,
+          -1.2079738373201911
+        ],
+        "gradient": [
+          2.139517947071201,
+          -12.1611156460267
+        ],
+        "first_moment_or_velocity": [
+          2.0921277497222306,
+          -12.349375334338728
+        ],
+        "second_moment": [
+          0.11682311862815178,
+          4.416410082971739
+        ],
+        "update": [
+          0.9540010910021612,
+          -0.9158732286819171
+        ],
+        "new": [
+          2.1419467943182573,
+          -1.1615761889674352
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 9.040264248725684
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 167,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 18,
+        "old": [
+          2.1419467943182573,
+          -1.1615761889674352
+        ],
+        "gradient": [
+          2.203544736575807,
+          -11.502864660402263
+        ],
+        "first_moment_or_velocity": [
+          2.1032694484075884,
+          -12.264724266945082
+        ],
+        "second_moment": [
+          0.12156190491561458,
+          4.544309568284298
+        ],
+        "update": [
+          0.9482396160787908,
+          -0.9043692069871725
+        ],
+        "new": [
+          2.0934638401171584,
+          -1.1157769405235929
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 8.416086329959986
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 168,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 19,
+        "old": [
+          2.0934638401171584,
+          -1.1157769405235929
+        ],
+        "gradient": [
+          2.0820690943516706,
+          -11.241785052932181
+        ],
+        "first_moment_or_velocity": [
+          2.1011494130019965,
+          -12.162430345543791
+        ],
+        "second_moment": [
+          0.12577535472435336,
+          4.666142989892343
+        ],
+        "update": [
+          0.9399626009278588,
+          -0.8932905904692225
+        ],
+        "new": [
+          2.045418978150707,
+          -1.07055452252987
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 7.82230432663533
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 169,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 20,
+        "old": [
+          2.045418978150707,
+          -1.07055452252987
+        ],
+        "gradient": [
+          1.9629708565815829,
+          -10.640485946516229
+        ],
+        "first_moment_or_velocity": [
+          2.0873315573599553,
+          -12.010235905641036
+        ],
+        "second_moment": [
+          0.12950283395341763,
+          4.77469678808046
+        ],
+        "update": [
+          0.9293998808836906,
+          -0.8807029483405903
+        ],
+        "new": [
+          1.9979262746174469,
+          -1.0259840978515755
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 7.2590715446249305
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 170,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 21,
+        "old": [
+          1.9979262746174469,
+          -1.0259840978515755
+        ],
+        "gradient": [
+          2.072251691737791,
+          -10.205525551685234
+        ],
+        "first_moment_or_velocity": [
+          2.085823570797739,
+          -11.829764870245455
+        ],
+        "second_moment": [
+          0.13366755819337436,
+          4.874074843078479
+        ],
+        "update": [
+          0.9237026820037096,
+          -0.867556280725263
+        ],
+        "new": [
+          1.9507421773799527,
+          -0.9820932917663866
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 6.725233689967224
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 171,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 22,
+        "old": [
+          1.9507421773799527,
+          -0.9820932917663866
+        ],
+        "gradient": [
+          1.8841912066510833,
+          -9.797716785357194
+        ],
+        "first_moment_or_velocity": [
+          2.0656603343830735,
+          -11.62656006175663
+        ],
+        "second_moment": [
+          0.13708406713840224,
+          4.965196022441471
+        ],
+        "update": [
+          0.913110166659615,
+          -0.8539664331197568
+        ],
+        "new": [
+          1.904111297958282,
+          -0.9389039234645156
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 6.220522804991491
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 172,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 23,
+        "old": [
+          1.904111297958282,
+          -0.9389039234645156
+        ],
+        "gradient": [
+          1.9157798788723548,
+          -9.367170374972254
+        ],
+        "first_moment_or_velocity": [
+          2.050672288832002,
+          -11.400621093078191
+        ],
+        "second_moment": [
+          0.140617195615556,
+          5.047974707252787
+        ],
+        "update": [
+          0.9050256886349495,
+          -0.8397573007346344
+        ],
+        "new": [
+          1.8579079578775555,
+          -0.8964466064660517
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.743993581194875
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 173,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 24,
+        "old": [
+          1.8579079578775555,
+          -0.8964466064660517
+        ],
+        "gradient": [
+          1.9450508356723746,
+          -8.942106509783049
+        ],
+        "first_moment_or_velocity": [
+          2.0401101435160394,
+          -11.154769634748678
+        ],
+        "second_moment": [
+          0.14425980117329024,
+          5.122888001377839
+        ],
+        "update": [
+          0.8990736478865559,
+          -0.8249307538421312
+        ],
+        "new": [
+          1.812025321504289,
+          -0.8547518454707121
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 5.294721469564302
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 174,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 25,
+        "old": [
+          1.812025321504289,
+          -0.8547518454707121
+        ],
+        "gradient": [
+          1.8799166778114784,
+          -8.540760547758232
+        ],
+        "first_moment_or_velocity": [
+          2.0240907969455835,
+          -10.893368726049635
+        ],
+        "second_moment": [
+          0.14764962808763069,
+          5.1907097041106045
+        ],
+        "update": [
+          0.891940856565152,
+          -0.8096010846277284
+        ],
+        "new": [
+          1.7665222660152793,
+          -0.8138444153165904
+        ],
+        "learning_rate": 0.05
+      },
+      "metrics": {
+        "loss": 4.872014119873892
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 175,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 26,
+        "old": [
+          1.7665222660152793,
+          -0.8138444153165904
+        ],
+        "gradient": [
+          1.7954342058842776,
+          -8.075315330582049
+        ],
+        "first_moment_or_velocity": [
+          2.001225137839453,
+          -10.611563386502876
+        ],
+        "second_moment": [
+          0.15072556244720237,
+          5.250729712094827
+        ],
+        "update": [
+          0.8830539498002841,
+          -0.7933307480423526
+        ],
+        "new": [
+          1.7440042867037684,
+          -0.7938076855117023
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.671428683907789
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 176,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 27,
+        "old": [
+          1.7440042867037684,
+          -0.7938076855117023
+        ],
+        "gradient": [
+          1.5982887047182017,
+          -7.970043976752753
+        ],
+        "first_moment_or_velocity": [
+          1.960931494527328,
+          -10.347411445527865
+        ],
+        "second_moment": [
+          0.15312936366838495,
+          5.309000583374106
+        ],
+        "update": [
+          0.8685912830467007,
+          -0.778408584885097
+        ],
+        "new": [
+          1.7218535035559248,
+          -0.774149018968197
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.4789232617010155
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 177,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 28,
+        "old": [
+          1.7218535035559248,
+          -0.774149018968197
+        ],
+        "gradient": [
+          1.6748162381266454,
+          -7.805377974506304
+        ],
+        "first_moment_or_velocity": [
+          1.9323199688872599,
+          -10.093208098425709
+        ],
+        "second_moment": [
+          0.15578124373620927,
+          5.36461550811564
+        ],
+        "update": [
+          0.8586568911963409,
+          -0.7642899164681628
+        ],
+        "new": [
+          1.6999566179001273,
+          -0.7548482338017509
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.293905531739334
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 178,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 29,
+        "old": [
+          1.6999566179001273,
+          -0.7548482338017509
+        ],
+        "gradient": [
+          1.672442392777459,
+          -7.398988206894069
+        ],
+        "first_moment_or_velocity": [
+          1.90633221127628,
+          -9.823786109272545
+        ],
+        "second_moment": [
+          0.15842252604963225,
+          5.413995919093281
+        ],
+        "update": [
+          0.8499794018556094,
+          -0.7492697849750652
+        ],
+        "new": [
+          1.678282143699262,
+          -0.7359277771189239
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 4.116263942605898
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 179,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 30,
+        "old": [
+          1.678282143699262,
+          -0.7359277771189239
+        ],
+        "gradient": [
+          1.5916990321299378,
+          -7.262449935730091
+        ],
+        "first_moment_or_velocity": [
+          1.8748688933616457,
+          -9.567652491918299
+        ],
+        "second_moment": [
+          0.16079760933246598,
+          5.461325102243174
+        ],
+        "update": [
+          0.8395789080753724,
+          -0.7351683287627879
+        ],
+        "new": [
+          1.656873100461453,
+          -0.7173645869555745
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.945673988606084
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 180,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 31,
+        "old": [
+          1.656873100461453,
+          -0.7173645869555745
+        ],
+        "gradient": [
+          1.4885861232998725,
+          -7.207134372554322
+        ],
+        "first_moment_or_velocity": [
+          1.8362406163554685,
+          -9.331600679981902
+        ],
+        "second_moment": [
+          0.16285270036961447,
+          5.507806563004985
+        ],
+        "update": [
+          0.8267160733437493,
+          -0.722422198024413
+        ],
+        "new": [
+          1.6357909803527437,
+          -0.6991246908582253
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.7817827325397406
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 181,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 32,
+        "old": [
+          1.6357909803527437,
+          -0.6991246908582253
+        ],
+        "gradient": [
+          1.6520662868632443,
+          -6.932624675446324
+        ],
+        "first_moment_or_velocity": [
+          1.8178231834062462,
+          -9.091703079528346
+        ],
+        "second_moment": [
+          0.16541917068543496,
+          5.5503600413325875
+        ],
+        "update": [
+          0.8215799651815443,
+          -0.7093748538987023
+        ],
+        "new": [
+          1.614842533478117,
+          -0.6812155383380432
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.6241312523309612
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 182,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 33,
+        "old": [
+          1.614842533478117,
+          -0.6812155383380432
+        ],
+        "gradient": [
+          1.6859651914574023,
+          -6.732820659860439
+        ],
+        "first_moment_or_velocity": [
+          1.8046373842113619,
+          -8.855814837561555
+        ],
+        "second_moment": [
+          0.16809623014155553,
+          5.590140555329099
+        ],
+        "update": [
+          0.8185298288815012,
+          -0.6965314215817978
+        ],
+        "new": [
+          1.5939755771227098,
+          -0.6636319489139137
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.472415888328235
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 183,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 34,
+        "old": [
+          1.5939755771227098,
+          -0.6636319489139137
+        ],
+        "gradient": [
+          1.559103069897866,
+          -6.6825546684055945
+        ],
+        "first_moment_or_velocity": [
+          1.7800839527800125,
+          -8.638488820645959
+        ],
+        "second_moment": [
+          0.17035893629397894,
+          5.62920695167
+        ],
+        "update": [
+          0.8112847993682344,
+          -0.6849036538973171
+        ],
+        "new": [
+          1.5732949632442232,
+          -0.6463434495792524
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.3264277947548586
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 184,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 35,
+        "old": [
+          1.5732949632442232,
+          -0.6463434495792524
+        ],
+        "gradient": [
+          1.6590925513699386,
+          -6.482564928280685
+        ],
+        "first_moment_or_velocity": [
+          1.7679848126390052,
+          -8.422896431409432
+        ],
+        "second_moment": [
+          0.1729411654516962,
+          5.665601392767704
+        ],
+        "update": [
+          0.8088919903864906,
+          -0.6732861020347722
+        ],
+        "new": [
+          1.55267933974375,
+          -0.6293497111659883
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.1858118607571075
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 185,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 36,
+        "old": [
+          1.55267933974375,
+          -0.6293497111659883
+        ],
+        "gradient": [
+          1.4251107074099578,
+          -6.406825833060231
+        ],
+        "first_moment_or_velocity": [
+          1.7336974021161005,
+          -8.221289371574512
+        ],
+        "second_moment": [
+          0.17479916481461902,
+          5.700983208630104
+        ],
+        "update": [
+          0.7979220606919796,
+          -0.6625549547245099
+        ],
+        "new": [
+          1.5323431183915146,
+          -0.612628499870084
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 3.0506061105062634
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 186,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 37,
+        "old": [
+          1.5323431183915146,
+          -0.612628499870084
+        ],
+        "gradient": [
+          1.4403978897913534,
+          -6.076568924295464
+        ],
+        "first_moment_or_velocity": [
+          1.7043674508836257,
+          -8.006817326846607
+        ],
+        "second_moment": [
+          0.17669911173071978,
+          5.732206915313188
+        ],
+        "update": [
+          0.7889414066352073,
+          -0.6507253027532772
+        ],
+        "new": [
+          1.5122364974460365,
+          -0.5962072101762845
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.92074479943487
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 187,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 38,
+        "old": [
+          1.5122364974460365,
+          -0.5962072101762845
+        ],
+        "gradient": [
+          1.526479071053093,
+          -5.893023566356068
+        ],
+        "first_moment_or_velocity": [
+          1.6865786129005724,
+          -7.795437950797552
+        ],
+        "second_moment": [
+          0.17885255097335218,
+          5.761202435151502
+        ],
+        "update": [
+          0.7845901609953345,
+          -0.6389513486049613
+        ],
+        "new": [
+          1.4922436842967914,
+          -0.5800843746586164
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.7958850152772214
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 188,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 39,
+        "old": [
+          1.4922436842967914,
+          -0.5800843746586164
+        ],
+        "gradient": [
+          1.449518419663138,
+          -5.784989777478493
+        ],
+        "first_moment_or_velocity": [
+          1.6628725935768291,
+          -7.594393133465647
+        ],
+        "second_moment": [
+          0.18077480207132154,
+          5.788907339441881
+        ],
+        "update": [
+          0.7778573492067402,
+          -0.6277760004755665
+        ],
+        "new": [
+          1.4724241896455488,
+          -0.5642449535530626
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.6758783351771642
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 189,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 40,
+        "old": [
+          1.4724241896455488,
+          -0.5642449535530626
+        ],
+        "gradient": [
+          1.5349832290422825,
+          -5.6733841895026496
+        ],
+        "first_moment_or_velocity": [
+          1.6500836571233743,
+          -7.4022922390693475
+        ],
+        "second_moment": [
+          0.1829502007826913,
+          5.815305720264138
+        ],
+        "update": [
+          0.7755586983158672,
+          -0.6170993773479482
+        ],
+        "new": [
+          1.4526671161402407,
+          -0.5486764078809756
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.5603498779834553
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 190,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 41,
+        "old": [
+          1.4526671161402407,
+          -0.5486764078809756
+        ],
+        "gradient": [
+          1.4983446398959819,
+          -5.552956672916421
+        ],
+        "first_moment_or_velocity": [
+          1.634909755400635,
+          -7.217358682454055
+        ],
+        "second_moment": [
+          0.18501228724181365,
+          5.84032574235516
+        ],
+        "update": [
+          0.7722743754318343,
+          -0.6067892543697067
+        ],
+        "new": [
+          1.4329970899754096,
+          -0.5333695074197626
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.4491554871649974
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 191,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 42,
+        "old": [
+          1.4329970899754096,
+          -0.5333695074197626
+        ],
+        "gradient": [
+          1.3966917053189025,
+          -5.371868863597459
+        ],
+        "first_moment_or_velocity": [
+          1.6110879503924618,
+          -7.032809700568396
+        ],
+        "second_moment": [
+          0.18677802267427845,
+          5.863342391700494
+        ],
+        "update": [
+          0.7653748747319906,
+          -0.5963127269681003
+        ],
+        "new": [
+          1.4135044688346161,
+          -0.5183283468687052
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.342318817545939
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 192,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 43,
+        "old": [
+          1.4135044688346161,
+          -0.5183283468687052
+        ],
+        "gradient": [
+          1.2939205042757123,
+          -5.134586220608494
+        ],
+        "first_moment_or_velocity": [
+          1.5793712057807867,
+          -6.842987352572405
+        ],
+        "second_moment": [
+          0.18826547492298928,
+          5.883843024965656
+        ],
+        "update": [
+          0.7550791792121981,
+          -0.5852060689756492
+        ],
+        "new": [
+          1.3942741132371024,
+          -0.5035686130575968
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.239906891705312
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 193,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 44,
+        "old": [
+          1.3942741132371024,
+          -0.5035686130575968
+        ],
+        "gradient": [
+          1.34733387921683,
+          -5.0344367187031995
+        ],
+        "first_moment_or_velocity": [
+          1.556167473124391,
+          -6.662132289185485
+        ],
+        "second_moment": [
+          0.18989251803015178,
+          5.903304735015317
+        ],
+        "update": [
+          0.7483547072531592,
+          -0.5746067727162953
+        ],
+        "new": [
+          1.375216677027464,
+          -0.489077551586425
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.1415947117160914
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 194,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 45,
+        "old": [
+          1.375216677027464,
+          -0.489077551586425
+        ],
+        "gradient": [
+          1.423291342918055,
+          -4.846122398261256
+        ],
+        "first_moment_or_velocity": [
+          1.5428798601037577,
+          -6.480531300093062
+        ],
+        "second_moment": [
+          0.19172838375894713,
+          5.920886332579232
+        ],
+        "update": [
+          0.745831987299258,
+          -0.5637276715769843
+        ],
+        "new": [
+          1.3562270731757258,
+          -0.4748620904091038
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 2.047145961545917
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 195,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 46,
+        "old": [
+          1.3562270731757258,
+          -0.4748620904091038
+        ],
+        "gradient": [
+          1.4227655840730045,
+          -4.758469452541981
+        ],
+        "first_moment_or_velocity": [
+          1.5308684325006825,
+          -6.308325115337954
+        ],
+        "second_moment": [
+          0.1935609172824108,
+          5.937608477777427
+        ],
+        "update": [
+          0.7438130065017338,
+          -0.5534049344182359
+        ],
+        "new": [
+          1.3372926912448886,
+          -0.46090825152604564
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.9563579526524815
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 196,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 47,
+        "old": [
+          1.3372926912448886,
+          -0.46090825152604564
+        ],
+        "gradient": [
+          1.2949628600404732,
+          -4.617054336351097
+        ],
+        "first_moment_or_velocity": [
+          1.5072778752546616,
+          -6.139198037439268
+        ],
+        "second_moment": [
+          0.1950442851740126,
+          5.9529880600444685
+        ],
+        "update": [
+          0.7366818374329853,
+          -0.5431219966810745
+        ],
+        "new": [
+          1.3185413221362527,
+          -0.44721497454613723
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.8692817763819196
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 197,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 48,
+        "old": [
+          1.3185413221362527,
+          -0.44721497454613723
+        ],
+        "gradient": [
+          1.1498078787404498,
+          -4.616860992703681
+        ],
+        "first_moment_or_velocity": [
+          1.4715308756032404,
+          -5.98696433296571
+        ],
+        "second_moment": [
+          0.1961712990468522,
+          5.9683504774103735
+        ],
+        "update": [
+          0.7240352544784493,
+          -0.5340569631693871
+        ],
+        "new": [
+          1.3001108054437576,
+          -0.43375174672326605
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.7858469421432297
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 198,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 49,
+        "old": [
+          1.3001108054437576,
+          -0.43375174672326605
+        ],
+        "gradient": [
+          1.1678408442083172,
+          -4.437242149992809
+        ],
+        "first_moment_or_velocity": [
+          1.441161872463748,
+          -5.83199211466842
+        ],
+        "second_moment": [
+          0.19733897998520655,
+          5.982071244830636
+        ],
+        "update": [
+          0.713684157246566,
+          -0.524554806905427
+        ],
+        "new": [
+          1.2819436738112324,
+          -0.4205294386139496
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.7059148351171376
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 199,
+      "kind": "optimizer_update",
+      "state": {
+        "optimizer": "adamw",
+        "epoch": 50,
+        "old": [
+          1.2819436738112324,
+          -0.4205294386139496
+        ],
+        "gradient": [
+          1.3219210964835761,
+          -4.295842291675502
+        ],
+        "first_moment_or_velocity": [
+          1.4292377948657309,
+          -5.678377132369128
+        ],
+        "second_moment": [
+          0.1988891163905497,
+          5.994543434580753
+        ],
+        "update": [
+          0.7115868113347212,
+          -0.5149618855536026
+        ],
+        "new": [
+          1.2638335176094115,
+          -0.40755025911545606
+        ],
+        "learning_rate": 0.025
+      },
+      "metrics": {
+        "loss": 1.629123648641866
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

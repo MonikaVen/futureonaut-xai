@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "retrieval_conditioned_generation",
+  "config": {
+    "seed": 42,
+    "steps": 60
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "train",
+      "state": {
+        "epoch": 1,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 2.785522937774658,
+        "gradient_norm": 0.8018121875161982
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "train",
+      "state": {
+        "epoch": 12,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 0.16861553490161896,
+        "gradient_norm": 0.2748300877075856
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "train",
+      "state": {
+        "epoch": 24,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 0.0036302676890045404,
+        "gradient_norm": 0.010984294352521767
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "train",
+      "state": {
+        "epoch": 36,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 0.0006979633471928537,
+        "gradient_norm": 0.0022274670066385876
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "train",
+      "state": {
+        "epoch": 48,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 0.00032706299680285156,
+        "gradient_norm": 0.0010132400293970335
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "train",
+      "state": {
+        "epoch": 60,
+        "parameters": 1192
+      },
+      "metrics": {
+        "loss_before_update": 0.00022804223408456892,
+        "gradient_norm": 0.0006864129307587512
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "retrieve",
+      "state": {
+        "query": "mars rover",
+        "scores": [
+          [
+            0.7071067690849304,
+            0.0,
+            0.3535533845424652,
+            0.0
+          ]
+        ],
+        "source_id": 0,
+        "source": "mars rover battery red"
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 7,
+      "kind": "generate",
+      "state": {
+        "source_id": 0,
+        "probabilities": [
+          5.707063905902032e-07,
+          0.0006182780489325523,
+          8.527798627255834e-07,
+          2.648125132509449e-07,
+          2.7410840175434714e-06,
+          6.047028477951244e-07,
+          7.280650606844574e-06,
+          1.7298214061156614e-07,
+          2.987709422086482e-07,
+          4.158872854986839e-07,
+          0.9993636012077332,
+          2.792577049604006e-07,
+          2.0045813187152817e-07,
+          2.9163845738366945e-07,
+          2.137621635256437e-07,
+          3.995490715169581e-06
+        ],
+        "token": "red",
+        "generated": [
+          "red"
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 8,
+      "kind": "generate",
+      "state": {
+        "source_id": 0,
+        "probabilities": [
+          3.5560943079104845e-09,
+          0.9995730519294739,
+          2.643174124017378e-09,
+          2.165797097219979e-09,
+          1.561112696890632e-07,
+          3.786424507268293e-09,
+          1.4294370132006406e-08,
+          1.5004326670009505e-09,
+          2.115448927142438e-09,
+          2.164405321636309e-09,
+          0.0004262713482603431,
+          2.3896036260850906e-09,
+          1.852401898538858e-09,
+          2.164896706347008e-09,
+          1.389304782328793e-09,
+          4.3144169126208e-07
+        ],
+        "token": "<eos>",
+        "generated": [
+          "red",
+          "<eos>"
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 9,
+      "kind": "grounding_check",
+      "state": {
+        "source": "mars rover battery red",
+        "generated": [
+          "red",
+          "<eos>"
+        ]
+      },
+      "metrics": {
+        "first_token_supported": 1
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Week 01: browser passed
+Week 02: browser passed
+Week 03: browser passed
+Week 04: browser passed
+Week 05: browser passed
+Week 06: browser passed
+Week 07: browser passed
+Week 08: browser passed
+Week 09: browser passed
+Week 10: browser passed
+Week 11: browser passed
+Week 12: browser passed
+Week 13: browser passed
+Week 14: browser passed
+Week 15: browser passed
+Browser errors: []

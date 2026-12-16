@@ -18,3 +18,5 @@ jobs:
       - run: git diff --exit-code -- futureonaut_xai/web
       - run: python examples/visualise.py
       - run: python examples/learning_lab.py
+      - run: python examples/academy.py
+      - run: python curriculum/python_extensions.py

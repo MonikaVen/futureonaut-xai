@@ -1,0 +1,741 @@
+{
+  "version": "0.6.0",
+  "labs": [
+    {
+      "id": "probability",
+      "week": 2,
+      "title": "Bayesian Detective and differentiable computation",
+      "lecture": "Bayes: posterior ∝ likelihood × prior. Bernoulli MLE maximises data likelihood; MAP adds a Beta prior. Entropy measures uncertainty, cross-entropy adds mismatch, KL is their difference. Reverse-mode differentiation traverses a DAG backwards and sums gradient contributions at shared nodes.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "prior": [
+          0.01,
+          0.1,
+          0.5
+        ],
+        "sensitivity": [
+          0.7,
+          0.9,
+          0.99
+        ],
+        "false_positive": [
+          0.01,
+          0.05,
+          0.2
+        ]
+      },
+      "exercises": [
+        "Predict the posterior for rare events; vary the base rate while holding test characteristics fixed.",
+        "Reconstruct the Bernoulli MLE and Beta(2,2) MAP from the counts.",
+        "Verify KL = cross-entropy − entropy and reconstruct the shared-input derivative with finite differences."
+      ],
+      "papers": [
+        {
+          "title": "Shannon, A Mathematical Theory of Communication",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+        },
+        {
+          "title": "Baydin et al., Automatic Differentiation in Machine Learning",
+          "url": "https://jmlr.org/papers/v18/17-468.html"
+        }
+      ],
+      "scope": "NumPy; scalar autodiff subset, not a tensor framework."
+    },
+    {
+      "id": "reasoning",
+      "week": 3,
+      "title": "Search and Bayesian networks",
+      "lecture": "DFS uses a stack; minimax backs up alternating extrema; alpha-beta pruning discards branches that cannot change the root value. CSP enumerates assignments satisfying constraints. Exact Bayesian-network inference sums a factored joint distribution.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ]
+      },
+      "exercises": [
+        "Reconstruct DFS frontier order.",
+        "Compare minimax leaf counts and root values with and without pruning.",
+        "Verify map-colouring constraints and normalisation of the Rain/Sprinkler/Wet joint distribution."
+      ],
+      "papers": [
+        {
+          "title": "Hart et al., A*",
+          "url": "https://doi.org/10.1109/TSSC.1968.300136"
+        },
+        {
+          "title": "Knuth and Moore, An analysis of alpha-beta pruning",
+          "url": "https://doi.org/10.1016/0004-3702(75)90019-3"
+        }
+      ],
+      "scope": "NumPy; small graph, game tree, CSP and exact enumeration."
+    },
+    {
+      "id": "classifiers",
+      "week": 4,
+      "title": "Decision Architect and Kernel Explorer",
+      "lecture": "k-NN votes using distances. Trees recursively split by impurity; forests aggregate trees. SVMs maximise margins; RBF kernels express similarities in an implicit feature space.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "depth": [
+          2,
+          3,
+          6
+        ],
+        "neighbors": [
+          1,
+          5,
+          11
+        ]
+      },
+      "exercises": [
+        "Compare held-out accuracy and first k-NN neighbour labels.",
+        "Reconstruct a tree split and compare impurity and forest votes.",
+        "Compare linear and RBF SVM support vectors and kernel matrices."
+      ],
+      "papers": [
+        {
+          "title": "Random Forests",
+          "url": "https://doi.org/10.1023/A:1010933404324"
+        },
+        {
+          "title": "Support-Vector Networks",
+          "url": "https://doi.org/10.1007/BF00994018"
+        }
+      ],
+      "scope": "scikit-learn; observed fitted states, not full solver internals."
+    },
+    {
+      "id": "mixture",
+      "week": 5,
+      "title": "Probabilistic clusters and anomaly scores",
+      "lecture": "EM alternates posterior responsibilities and maximum-likelihood parameter updates. A mixture density can assign low likelihood to atypical points.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          5,
+          15,
+          30
+        ]
+      },
+      "exercises": [
+        "Check responsibilities sum to one.",
+        "Reconstruct weighted means and compare likelihood across iterations.",
+        "Compare negative log density for typical and unusual observations."
+      ],
+      "papers": [
+        {
+          "title": "Dempster et al., Maximum Likelihood from Incomplete Data via the EM Algorithm",
+          "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x"
+        }
+      ],
+      "scope": "NumPy; 1D two-component Gaussian mixture; density is not calibrated anomaly probability."
+    },
+    {
+      "id": "representations",
+      "week": 5,
+      "title": "Compress Intelligence / Learn Without Labels",
+      "lecture": "Autoencoders learn a nonlinear bottleneck and reconstruct inputs. Contrastive learning uses augmented positive pairs and other examples as negatives; NT-Xent normalises similarities with temperature.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          15,
+          35,
+          70
+        ]
+      },
+      "exercises": [
+        "Inspect latent coordinates and held-out reconstructions.",
+        "Compare contrastive positive similarities before and after optimisation.",
+        "Explain augmentation assumptions, collapse and why reconstruction does not imply semantic usefulness."
+      ],
+      "papers": [
+        {
+          "title": "Hinton and Salakhutdinov, Reducing the Dimensionality of Data with Neural Networks",
+          "url": "https://doi.org/10.1126/science.1127647"
+        },
+        {
+          "title": "SimCLR",
+          "url": "https://proceedings.mlr.press/v119/chen20j.html"
+        }
+      ],
+      "scope": "PyTorch; synthetic data, miniature AE and SimCLR-style objective."
+    },
+    {
+      "id": "reliability",
+      "week": 6,
+      "title": "Trust Your Confidence",
+      "lecture": "Cross-validation estimates performance across folds; preprocessing must be fitted within each fold to avoid leakage. ROC-AUC measures ranking, AP summarises precision-recall, Brier and ECE describe probability reliability. Temperature is fitted on validation only.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ]
+      },
+      "exercises": [
+        "Compare cross-validation scores and separate validation/test sizes.",
+        "Reconstruct reliability-bin ECE; compare pre/post calibration metrics.",
+        "Interpret paired bootstrap interval and discuss imbalance, sampling variability and leakage."
+      ],
+      "papers": [
+        {
+          "title": "Guo et al., On Calibration of Modern Neural Networks",
+          "url": "https://proceedings.mlr.press/v70/guo17a.html"
+        },
+        {
+          "title": "Davis and Goadrich, Relationship Between Precision-Recall and ROC Curves",
+          "url": "https://doi.org/10.1145/1143844.1143874"
+        }
+      ],
+      "scope": "scikit-learn; synthetic imbalanced binary data, not epistemic uncertainty decomposition."
+    },
+    {
+      "id": "uncertainty",
+      "week": 6,
+      "title": "Uncertainty and data leakage",
+      "lecture": "Bootstrap model disagreement is a proxy for epistemic uncertainty. Conditional Bernoulli variance describes aleatoric uncertainty under the assumed model. Selecting features before cross-validation uses labels from the held-out fold.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ]
+      },
+      "exercises": [
+        "Compare member variance and mean Bernoulli variance across queries.",
+        "Compare valid pipeline and leaked cross-validation on random labels.",
+        "Explain why ensemble disagreement is not a calibrated OOD score."
+      ],
+      "papers": [
+        {
+          "title": "On Calibration of Modern Neural Networks",
+          "url": "https://proceedings.mlr.press/v70/guo17a.html"
+        }
+      ],
+      "scope": "scikit-learn; synthetic bootstrap ensemble and intentionally invalid leakage control."
+    },
+    {
+      "id": "optimizers",
+      "week": 7,
+      "title": "Optimiser Race",
+      "lecture": "SGD uses a noisy gradient estimate. Momentum accumulates velocity; Adam rescales a bias-corrected first moment by the second moment; AdamW decouples weight decay. Learning-rate scheduling changes step magnitude.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          50,
+          100
+        ],
+        "lr": [
+          0.01,
+          0.05,
+          0.1
+        ]
+      },
+      "exercises": [
+        "Hold seed and learning rate fixed and compare all four trajectories.",
+        "Reconstruct Adam bias correction and the AdamW decay term.",
+        "Change learning rate and inspect the schedule and loss; explain why one landscape cannot establish universal superiority."
+      ],
+      "papers": [
+        {
+          "title": "Adam",
+          "url": "https://arxiv.org/abs/1412.6980"
+        },
+        {
+          "title": "AdamW",
+          "url": "https://arxiv.org/abs/1711.05101"
+        }
+      ],
+      "scope": "NumPy; synthetic noisy quadratic, not a deep-model benchmark."
+    },
+    {
+      "id": "regularization",
+      "week": 7,
+      "title": "Regularisation and normalisation",
+      "lecture": "Dropout masks activations and rescales survivors during training; batch norm and layer norm normalise different axes. Weight decay shrinks parameters. Xavier/He initialisation target different activation regimes.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          15,
+          30,
+          60
+        ]
+      },
+      "exercises": [
+        "Reconstruct a masked activation and compare batch and layer means.",
+        "Compare plain and regularised networks on the same held-out split.",
+        "Inspect initialisation variances; explain why dropout is disabled during evaluation."
+      ],
+      "papers": [
+        {
+          "title": "Dropout",
+          "url": "https://jmlr.org/papers/v15/srivastava14a.html"
+        },
+        {
+          "title": "Batch Normalization",
+          "url": "https://arxiv.org/abs/1502.03167"
+        },
+        {
+          "title": "Layer Normalization",
+          "url": "https://arxiv.org/abs/1607.06450"
+        }
+      ],
+      "scope": "PyTorch; two bundled interventions, not isolated causal effects."
+    },
+    {
+      "id": "vision",
+      "week": 8,
+      "title": "Trainable CNN and Vision Transformer",
+      "lecture": "CNNs learn shared spatial filters; residual connections add an identity path. ViTs embed image patches and apply self-attention. Both can be trained on the same synthetic image labels.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          15,
+          30,
+          60
+        ]
+      },
+      "exercises": [
+        "Inspect CNN kernels and feature maps.",
+        "Inspect ViT patch embeddings; relate patch size to token count.",
+        "Compare held-out accuracy without claiming performance on natural images."
+      ],
+      "papers": [
+        {
+          "title": "ResNet",
+          "url": "https://arxiv.org/abs/1512.03385"
+        },
+        {
+          "title": "Vision Transformer",
+          "url": "https://arxiv.org/abs/2010.11929"
+        }
+      ],
+      "scope": "PyTorch; tiny residual CNN and ViT, not full ResNet/ViT checkpoints."
+    },
+    {
+      "id": "sequence",
+      "week": 9,
+      "title": "Trainable temporal architectures",
+      "lecture": "RNNs compress history into a state; LSTM and GRU use gates. Causal TCNs use dilated filters and residuals. State-space recurrence uses a state transition; selective recurrence adapts it to inputs.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          40,
+          80
+        ]
+      },
+      "exercises": [
+        "Train six forecasting models on the same time-separated split.",
+        "Reconstruct LSTM and GRU gates; verify gate reconstruction error.",
+        "Compare parameter counts and held-out MSE; inspect the TCN receptive field in the core browser lab."
+      ],
+      "papers": [
+        {
+          "title": "LSTM",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9377276/"
+        },
+        {
+          "title": "TCN",
+          "url": "https://arxiv.org/abs/1803.01271"
+        },
+        {
+          "title": "Mamba",
+          "url": "https://arxiv.org/abs/2312.00752"
+        }
+      ],
+      "scope": "PyTorch; trainable RNN/LSTM/GRU/TCN and simplified diagonal SSM, not Mamba or selective scan."
+    },
+    {
+      "id": "language",
+      "week": 10,
+      "title": "Train a Transformer and adapt it",
+      "lecture": "Embeddings map IDs to vectors; learned QKV projections and RoPE produce masked attention. Pre-norm residual blocks include a feedforward network. Cross-entropy trains next-token prediction; KV cache reuses past keys/values. LoRA learns low-rank updates to frozen weights.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          50,
+          100
+        ],
+        "heads": [
+          1,
+          2,
+          4
+        ]
+      },
+      "exercises": [
+        "Inspect learned QKV, attention and residuals; verify masked future probabilities.",
+        "Compare cached versus full-sequence logits; inspect sampled probabilities.",
+        "Compare frozen-base and adapted output-head loss on a changed token rule."
+      ],
+      "papers": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "RoFormer",
+          "url": "https://arxiv.org/abs/2104.09864"
+        },
+        {
+          "title": "LoRA",
+          "url": "https://arxiv.org/abs/2106.09685"
+        }
+      ],
+      "scope": "PyTorch; integer synthetic tokens, one causal block; LoRA only output head, not pretrained LLM."
+    },
+    {
+      "id": "tokenization",
+      "week": 10,
+      "title": "Subword tokenisation",
+      "lecture": "Byte-pair encoding repeatedly merges frequent adjacent symbol pairs. Fit merge rules on training words, then reuse them on unfamiliar words.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "merges": [
+          2,
+          6,
+          10
+        ]
+      },
+      "exercises": [
+        "Recompute the first pair count.",
+        "Compare held-out token segmentation across merge budgets.",
+        "Discuss unknown characters and byte-level vocabularies."
+      ],
+      "papers": [
+        {
+          "title": "Neural Machine Translation of Rare Words with Subword Units",
+          "url": "https://arxiv.org/abs/1508.07909"
+        }
+      ],
+      "scope": "Character-level teaching BPE with word markers, not production byte tokenizer."
+    },
+    {
+      "id": "generative",
+      "week": 11,
+      "title": "Generate from Noise",
+      "lecture": "VAE uses a reparameterised latent distribution and a reconstruction/KL objective. GAN optimises generator and discriminator adversarially. DDPM adds scheduled Gaussian noise and trains a noise predictor used in reverse sampling.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          45,
+          90
+        ]
+      },
+      "exercises": [
+        "Inspect VAE latent mean, log variance, KL and reconstructions.",
+        "Track discriminator/generator losses; inspect generated points.",
+        "Step through the reverse diffusion chain and compare noise prediction losses."
+      ],
+      "papers": [
+        {
+          "title": "Auto-Encoding Variational Bayes",
+          "url": "https://arxiv.org/abs/1312.6114"
+        },
+        {
+          "title": "Generative Adversarial Nets",
+          "url": "https://arxiv.org/abs/1406.2661"
+        },
+        {
+          "title": "DDPM",
+          "url": "https://arxiv.org/abs/2006.11239"
+        }
+      ],
+      "scope": "PyTorch; 2D synthetic samples, beta-VAE-style loss, toy DDPM; no perceptual quality benchmark."
+    },
+    {
+      "id": "retrieval",
+      "week": 12,
+      "title": "Neural evidence and hypothesis graphs",
+      "lecture": "A dual encoder learns query/document similarities from paired data. Retrieved evidence can ground an extractive answer. Graph paths connect facts; likelihood evidence updates explicit competing hypotheses.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          50,
+          100
+        ]
+      },
+      "exercises": [
+        "Inspect embedding similarities and retrieve a new query.",
+        "Check source IDs in extracted evidence and discuss lexical ambiguity.",
+        "Trace two-hop knowledge-graph paths and calculate posterior hypothesis weights."
+      ],
+      "papers": [
+        {
+          "title": "Dense Passage Retrieval",
+          "url": "https://arxiv.org/abs/2004.04906"
+        },
+        {
+          "title": "Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2005.11401"
+        }
+      ],
+      "scope": "PyTorch; four fictional documents; extractive synthesis, not LLM-based RAG."
+    },
+    {
+      "id": "grounded_generation",
+      "week": 12,
+      "title": "Retrieval-conditioned neural generation",
+      "lecture": "Retrieve a document, then condition a neural next-token predictor on the retrieved document and previous token. Grounding requires verifying the generated answer against the actual source.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          60,
+          100
+        ]
+      },
+      "exercises": [
+        "Inspect retrieval ranking and source.",
+        "Replay generated token distributions.",
+        "Check whether the answer is present in the retrieved document and discuss the tiny corpus limitation."
+      ],
+      "papers": [
+        {
+          "title": "Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2005.11401"
+        }
+      ],
+      "scope": "Tiny neural autoregressor trained on four synthetic facts; not a pretrained RAG system."
+    },
+    {
+      "id": "rl",
+      "week": 13,
+      "title": "Deep policy learning",
+      "lecture": "SARSA bootstraps the actually selected next action; DQN learns action values with replay and a target network; PPO uses a clipped probability ratio objective and a learned baseline.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          60,
+          100
+        ]
+      },
+      "exercises": [
+        "Compare episodic returns and greedy evaluation paths.",
+        "Explain terminal-state targets and the DQN target-network update.",
+        "Compare SARSA vs PPO on-policy learning and distinguish clipped policy ratios from gradient clipping."
+      ],
+      "papers": [
+        {
+          "title": "DQN",
+          "url": "https://doi.org/10.1038/nature14236"
+        },
+        {
+          "title": "PPO",
+          "url": "https://arxiv.org/abs/1707.06347"
+        }
+      ],
+      "scope": "PyTorch; six-state chain; simplified PPO with Monte Carlo returns, no GAE."
+    },
+    {
+      "id": "latent_world",
+      "week": 14,
+      "title": "Learn and imagine latent futures",
+      "lecture": "Encode observations into a small latent state; predict next latent state using actions. Reconstruction constrains representation collapse; stop-gradient prediction resembles joint-embedding predictive learning. Planning evaluates candidate latent rollouts.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          30,
+          70,
+          120
+        ]
+      },
+      "exercises": [
+        "Inspect latent predictions and held-out decoded error.",
+        "Compare candidate rollout costs and selected action sequence.",
+        "Measure error after changing environmental action effectiveness; discuss model uncertainty."
+      ],
+      "papers": [
+        {
+          "title": "World Models",
+          "url": "https://arxiv.org/abs/1803.10122"
+        },
+        {
+          "title": "DreamerV3",
+          "url": "https://arxiv.org/abs/2301.04104"
+        },
+        {
+          "title": "I-JEPA",
+          "url": "https://arxiv.org/abs/2301.08243"
+        }
+      ],
+      "scope": "PyTorch; deterministic reconstruction-regularised latent dynamics, not I-JEPA/Dreamer or uncertainty-aware planner."
+    },
+    {
+      "id": "uncertainty_planning",
+      "week": 14,
+      "title": "Uncertainty-aware model planning",
+      "lecture": "Ensemble dynamics predict a distribution of rollout costs. A risk-sensitive objective adds cost dispersion to expected cost.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          40,
+          80
+        ]
+      },
+      "exercises": [
+        "Compare held-out mean and ensemble spread.",
+        "Reconstruct each candidate mean and cost standard deviation.",
+        "Compare selected actions at three risk weights; discuss why ensemble spread can be miscalibrated."
+      ],
+      "papers": [
+        {
+          "title": "Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models",
+          "url": "https://arxiv.org/abs/1805.12114"
+        }
+      ],
+      "scope": "Five deterministic neural models; risk heuristic, not probabilistic PETS or safety guarantee."
+    },
+    {
+      "id": "explainability",
+      "week": 15,
+      "title": "Explain the Decision",
+      "lecture": "Permutation importance measures loss change under feature shuffle. Baseline Shapley values allocate prediction differences over coalitions; local weighted surrogates approximate nearby behaviour. Integrated gradients integrate path derivatives; Grad-CAM weights spatial maps by class gradients. Patching, ablation and counterfactuals are interventions.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          20,
+          40,
+          80
+        ]
+      },
+      "exercises": [
+        "Compare permutation, exact baseline Shapley and integrated gradients; verify completeness.",
+        "Inspect surrogate residual and counterfactual distance; do not assume plausibility.",
+        "Compare activation patching and ablation; reconstruct Grad-CAM channel weights."
+      ],
+      "papers": [
+        {
+          "title": "SHAP",
+          "url": "https://arxiv.org/abs/1705.07874"
+        },
+        {
+          "title": "LIME",
+          "url": "https://arxiv.org/abs/1602.04938"
+        },
+        {
+          "title": "Integrated Gradients",
+          "url": "https://arxiv.org/abs/1703.01365"
+        },
+        {
+          "title": "Grad-CAM",
+          "url": "https://arxiv.org/abs/1610.02391"
+        }
+      ],
+      "scope": "PyTorch/NumPy; exact fixed-baseline Shapley not conditional SHAP, LIME-style continuous surrogate; causal claims limited."
+    },
+    {
+      "id": "trustworthy",
+      "week": 15,
+      "title": "Challenge the Intelligence",
+      "lecture": "Adversarial perturbations test local sensitivity. Group rates and equal-opportunity measures describe fairness under defined labels. Laplace noise protects a sensitivity-one count under epsilon-DP per release. Permission checks govern simulated agent calls.",
+      "parameters": {
+        "seed": [
+          42,
+          7,
+          19
+        ],
+        "steps": [
+          15,
+          30,
+          60
+        ]
+      },
+      "exercises": [
+        "Compare clean and perturbed synthetic classification accuracy.",
+        "Inspect group rates and discuss fairness metric conflicts.",
+        "Compare noisy count errors across epsilon; verify denied tools never execute."
+      ],
+      "papers": [
+        {
+          "title": "Explaining and Harnessing Adversarial Examples",
+          "url": "https://arxiv.org/abs/1412.6572"
+        },
+        {
+          "title": "Equality of Opportunity in Supervised Learning",
+          "url": "https://arxiv.org/abs/1610.02413"
+        },
+        {
+          "title": "NIST AI RMF",
+          "url": "https://doi.org/10.6028/NIST.AI.100-1"
+        }
+      ],
+      "scope": "Synthetic model and agent only; no external tool execution; privacy demonstration not a private training pipeline."
+    }
+  ]
+}

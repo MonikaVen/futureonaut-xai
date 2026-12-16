@@ -1,0 +1,22 @@
+probability replay OK
+reasoning replay OK
+classifiers replay OK
+mixture replay OK
+representations replay OK
+reliability replay OK
+uncertainty replay OK
+optimizers replay OK
+regularization replay OK
+vision replay OK
+sequence replay OK
+language replay OK
+tokenization replay OK
+generative replay OK
+retrieval replay OK
+grounded_generation replay OK
+rl replay OK
+latent_world replay OK
+uncertainty_planning replay OK
+explainability replay OK
+trustworthy replay OK
+21 recorded labs, live Bayes and optimizers, import, embedded catalogue: PASS; zero page errors

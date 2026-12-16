@@ -1,0 +1,465 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "byte_pair_tokenization",
+  "config": {
+    "seed": 42,
+    "merges": 6
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "r",
+          "o"
+        ],
+        "count": 7,
+        "tokens": [
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "b",
+            "o",
+            "t",
+            "</w>"
+          ],
+          [
+            "ro",
+            "b",
+            "o",
+            "t",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "b",
+            "o",
+            "t",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "b",
+            "o",
+            "t",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "b",
+          "o"
+        ],
+        "count": 4,
+        "tokens": [
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bo",
+            "t",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bo",
+            "t",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bo",
+            "t",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bo",
+            "t",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "bo",
+          "t"
+        ],
+        "count": 4,
+        "tokens": [
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bot",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bot",
+            "s",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bot",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "bot",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "ro",
+          "bot"
+        ],
+        "count": 4,
+        "tokens": [
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "robot",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "e",
+            "r",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "e",
+          "r"
+        ],
+        "count": 3,
+        "tokens": [
+          [
+            "ro",
+            "v",
+            "er",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "er",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "robot",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "ro",
+            "v",
+            "er",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "bpe_merge",
+      "state": {
+        "pair": [
+          "ro",
+          "v"
+        ],
+        "count": 3,
+        "tokens": [
+          [
+            "rov",
+            "er",
+            "</w>"
+          ],
+          [
+            "rov",
+            "er",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "robot",
+            "s",
+            "</w>"
+          ],
+          [
+            "robot",
+            "i",
+            "c",
+            "</w>"
+          ],
+          [
+            "rov",
+            "er",
+            "</w>"
+          ],
+          [
+            "robot",
+            "</w>"
+          ],
+          [
+            "o",
+            "r",
+            "b",
+            "i",
+            "t",
+            "</w>"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "heldout_tokenization",
+      "state": {
+        "word": "robotics",
+        "tokens": [
+          "robot",
+          "i",
+          "c",
+          "s",
+          "</w>"
+        ],
+        "rules": [
+          [
+            "r",
+            "o"
+          ],
+          [
+            "b",
+            "o"
+          ],
+          [
+            "bo",
+            "t"
+          ],
+          [
+            "ro",
+            "bot"
+          ],
+          [
+            "e",
+            "r"
+          ],
+          [
+            "ro",
+            "v"
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

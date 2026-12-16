@@ -3,3 +3,5 @@ recursive-include futureonaut_xai/web *.js *.css *.html *.json
 recursive-include examples *.py *.html
 recursive-include traces *.json
 recursive-include tests *.py
+
+recursive-include curriculum *.py *.md

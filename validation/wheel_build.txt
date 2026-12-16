@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/futureonaut-xai-v05/futureonaut-xai
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: futureonaut-xai
+  Building wheel for futureonaut-xai (pyproject.toml): started
+  Building wheel for futureonaut-xai (pyproject.toml): finished with status 'done'
+  Created wheel for futureonaut-xai: filename=futureonaut_xai-0.5.0-py3-none-any.whl size=71520 sha256=e8d1f9a8e68d4313f513505dd2bdbac1d3a19f7acf5ef30e42e432ff1f3f1f49
+  Stored in directory: /tmp/pip-ephem-wheel-cache-ehw90pui/wheels/6b/1b/a8/04bd68aab698d9683fec77d6208b273ef36b2b9e3b51299b58
+Successfully built futureonaut-xai

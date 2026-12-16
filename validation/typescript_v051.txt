@@ -1,0 +1,252 @@
+
+> futureonaut-xai-visualisation@0.5.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> futureonaut-xai-visualisation@0.5.1 build
+> tsc -p tsconfig.json && python learning/build.py && tsc -p curriculum/tsconfig.json
+
+TAP version 13
+# Subtest: week 1 deterministic finite trace
+ok 1 - week 1 deterministic finite trace
+  ---
+  duration_ms: 28.001764
+  type: 'test'
+  ...
+# Subtest: week 2 deterministic finite trace
+ok 2 - week 2 deterministic finite trace
+  ---
+  duration_ms: 4.052146
+  type: 'test'
+  ...
+# Subtest: week 3 deterministic finite trace
+ok 3 - week 3 deterministic finite trace
+  ---
+  duration_ms: 5.856398
+  type: 'test'
+  ...
+# Subtest: week 4 deterministic finite trace
+ok 4 - week 4 deterministic finite trace
+  ---
+  duration_ms: 47.163834
+  type: 'test'
+  ...
+# Subtest: week 5 deterministic finite trace
+ok 5 - week 5 deterministic finite trace
+  ---
+  duration_ms: 19.128807
+  type: 'test'
+  ...
+# Subtest: week 6 deterministic finite trace
+ok 6 - week 6 deterministic finite trace
+  ---
+  duration_ms: 90.640063
+  type: 'test'
+  ...
+# Subtest: week 7 deterministic finite trace
+ok 7 - week 7 deterministic finite trace
+  ---
+  duration_ms: 0.337887
+  type: 'test'
+  ...
+# Subtest: week 8 deterministic finite trace
+ok 8 - week 8 deterministic finite trace
+  ---
+  duration_ms: 2.219469
+  type: 'test'
+  ...
+# Subtest: week 9 deterministic finite trace
+ok 9 - week 9 deterministic finite trace
+  ---
+  duration_ms: 1.977035
+  type: 'test'
+  ...
+# Subtest: week 10 deterministic finite trace
+ok 10 - week 10 deterministic finite trace
+  ---
+  duration_ms: 1.775459
+  type: 'test'
+  ...
+# Subtest: week 11 deterministic finite trace
+ok 11 - week 11 deterministic finite trace
+  ---
+  duration_ms: 1.7229
+  type: 'test'
+  ...
+# Subtest: week 12 deterministic finite trace
+ok 12 - week 12 deterministic finite trace
+  ---
+  duration_ms: 2.945823
+  type: 'test'
+  ...
+# Subtest: week 13 deterministic finite trace
+ok 13 - week 13 deterministic finite trace
+  ---
+  duration_ms: 9.778102
+  type: 'test'
+  ...
+# Subtest: week 14 deterministic finite trace
+ok 14 - week 14 deterministic finite trace
+  ---
+  duration_ms: 9.591598
+  type: 'test'
+  ...
+# Subtest: week 15 deterministic finite trace
+ok 15 - week 15 deterministic finite trace
+  ---
+  duration_ms: 0.247917
+  type: 'test'
+  ...
+# Subtest: BFS and A* equal shortest path costs, Horn logic respects missing premise
+ok 16 - BFS and A* equal shortest path costs, Horn logic respects missing premise
+  ---
+  duration_ms: 5.28124
+  type: 'test'
+  ...
+# Subtest: linear regression exactly reconstructs noiseless data
+ok 17 - linear regression exactly reconstructs noiseless data
+  ---
+  duration_ms: 18.554177
+  type: 'test'
+  ...
+# Subtest: k-means inertia nonincreasing and PCA axis unit length
+ok 18 - k-means inertia nonincreasing and PCA axis unit length
+  ---
+  duration_ms: 4.349302
+  type: 'test'
+  ...
+# Subtest: convolution patch products and output dimensions
+ok 19 - convolution patch products and output dimensions
+  ---
+  duration_ms: 0.759144
+  type: 'test'
+  ...
+# Subtest: RNN weight derivative matches finite differences
+ok 20 - RNN weight derivative matches finite differences
+  ---
+  duration_ms: 1.706052
+  type: 'test'
+  ...
+# Subtest: attention row sums and causal zero probabilities
+ok 21 - attention row sums and causal zero probabilities
+  ---
+  duration_ms: 0.989297
+  type: 'test'
+  ...
+# Subtest: bigram probabilities, top-k and deterministic greedy
+ok 22 - bigram probabilities, top-k and deterministic greedy
+  ---
+  duration_ms: 1.383946
+  type: 'test'
+  ...
+# Subtest: retrieval abstains on absent evidence and exposes conflict
+ok 23 - retrieval abstains on absent evidence and exposes conflict
+  ---
+  duration_ms: 1.765343
+  type: 'test'
+  ...
+# Subtest: RL terminal bootstrap and exploratory greedy evaluation
+ok 24 - RL terminal bootstrap and exploratory greedy evaluation
+  ---
+  duration_ms: 5.562903
+  type: 'test'
+  ...
+# Subtest: world dynamics learned and shifted model error
+ok 25 - world dynamics learned and shifted model error
+  ---
+  duration_ms: 7.682156
+  type: 'test'
+  ...
+# Subtest: permission gate denies unknown and private even with approval
+ok 26 - permission gate denies unknown and private even with approval
+  ---
+  duration_ms: 0.447455
+  type: 'test'
+  ...
+# Subtest: every parameter option generates finite trace with defaults for other parameters
+ok 27 - every parameter option generates finite trace with defaults for other parameters
+  ---
+  duration_ms: 891.325903
+  type: 'test'
+  ...
+# Subtest: TCN receptive fields and causal prefix invariance
+ok 28 - TCN receptive fields and causal prefix invariance
+  ---
+  duration_ms: 4.868751
+  type: 'test'
+  ...
+# Subtest: TCN layer tap reconstruction and identity residual
+ok 29 - TCN layer tap reconstruction and identity residual
+  ---
+  duration_ms: 2.075352
+  type: 'test'
+  ...
+# Subtest: all Python XOR predictions reproduced by TypeScript
+ok 30 - all Python XOR predictions reproduced by TypeScript
+  ---
+  duration_ms: 1.896656
+  type: 'test'
+  ...
+# Subtest: norm clipping matches Python
+ok 31 - norm clipping matches Python
+  ---
+  duration_ms: 0.348935
+  type: 'test'
+  ...
+# Subtest: value clipping and zero gradient
+ok 32 - value clipping and zero gradient
+  ---
+  duration_ms: 1.274362
+  type: 'test'
+  ...
+# Subtest: input validation
+ok 33 - input validation
+  ---
+  duration_ms: 0.732018
+  type: 'test'
+  ...
+# Subtest: heterogeneous architecture and deterministic initialization
+ok 34 - heterogeneous architecture and deterministic initialization
+  ---
+  duration_ms: 2.251172
+  type: 'test'
+  ...
+# Subtest: XOR nonlinear fit and matched baseline
+ok 35 - XOR nonlinear fit and matched baseline
+  ---
+  duration_ms: 353.810071
+  type: 'test'
+  ...
+# Subtest: clipping and exact reconstruction
+ok 36 - clipping and exact reconstruction
+  ---
+  duration_ms: 2.162652
+  type: 'test'
+  ...
+# Subtest: analytic gradients agree with finite difference
+ok 37 - analytic gradients agree with finite difference
+  ---
+  duration_ms: 2.101301
+  type: 'test'
+  ...
+# Subtest: datasets change training targets
+ok 38 - datasets change training targets
+  ---
+  duration_ms: 2.81083
+  type: 'test'
+  ...
+# Subtest: worker returns bounded progress and rejects invalid chunks
+ok 39 - worker returns bounded progress and rejects invalid chunks
+  ---
+  duration_ms: 3.802825
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1264.648911

@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "trustworthy_ai",
+  "config": {
+    "seed": 42,
+    "steps": 30
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "train",
+      "state": {
+        "epoch": 1,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.7456056475639343,
+        "gradient_norm": 0.45953892879513647
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "train",
+      "state": {
+        "epoch": 6,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.6746174693107605,
+        "gradient_norm": 0.40955579906682404
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "train",
+      "state": {
+        "epoch": 12,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.6068863272666931,
+        "gradient_norm": 0.35897786430988277
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "train",
+      "state": {
+        "epoch": 18,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.5484469532966614,
+        "gradient_norm": 0.31753043175897366
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "train",
+      "state": {
+        "epoch": 24,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.4974534809589386,
+        "gradient_norm": 0.2816462849130835
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "train",
+      "state": {
+        "epoch": 30,
+        "parameters": 3
+      },
+      "metrics": {
+        "loss_before_update": 0.4550892412662506,
+        "gradient_norm": 0.25077540423759237
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "fgsm_synthetic",
+      "state": {
+        "perturbation": [
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            -0.25,
+            -0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.25,
+            0.2500000596046448
+          ],
+          [
+            -0.25,
+            -0.2500000298023224
+          ],
+          [
+            0.25,
+            0.25
+          ]
+        ]
+      },
+      "metrics": {
+        "clean_accuracy": 0.8666666746139526,
+        "perturbed_accuracy": 0.6499999761581421
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 7,
+      "kind": "fairness",
+      "state": {
+        "group_metrics": [
+          {
+            "group": 0,
+            "count": 30,
+            "positive_rate": 0.2666666805744171,
+            "tpr": 0.6153846383094788
+          },
+          {
+            "group": 1,
+            "count": 30,
+            "positive_rate": 0.7666666507720947,
+            "tpr": 1.0
+          }
+        ]
+      },
+      "metrics": {
+        "demographic_parity_gap": 0.4999999701976776
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 8,
+      "kind": "privacy_laplace",
+      "state": {
+        "epsilon": 0.1,
+        "sensitivity": 1,
+        "sample_noisy_counts": [
+          42.93878642641707,
+          33.696143736934566,
+          47.630006343987716,
+          40.02090648515973,
+          18.30571585959017,
+          65.20941436640595,
+          42.38729244549569,
+          43.489326205054745,
+          21.38309526953472,
+          33.95496756547258,
+          32.01049406864215,
+          54.20934497383234
+        ]
+      },
+      "metrics": {
+        "mean_absolute_error": 10.124163067273155
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 9,
+      "kind": "privacy_laplace",
+      "state": {
+        "epsilon": 1,
+        "sensitivity": 1,
+        "sample_noisy_counts": [
+          32.913543616389305,
+          34.91283306517336,
+          33.64543728021005,
+          33.81141952468086,
+          35.307293969380325,
+          34.75901674210368,
+          36.8560093939975,
+          34.55107346277694,
+          35.60213761107909,
+          34.919005604951295,
+          35.38551925909599,
+          35.22238223298054
+        ]
+      },
+      "metrics": {
+        "mean_absolute_error": 1.0026881870556945
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 10,
+      "kind": "privacy_laplace",
+      "state": {
+        "epsilon": 5,
+        "sensitivity": 1,
+        "sample_noisy_counts": [
+          35.23133130872753,
+          34.977316754652655,
+          35.47278643177251,
+          35.071789556242805,
+          34.70762197234104,
+          35.29409697808467,
+          34.99565931131836,
+          34.74773464850526,
+          34.76276050006588,
+          35.09402244549878,
+          34.52868678703884,
+          34.88869153227504
+        ]
+      },
+      "metrics": {
+        "mean_absolute_error": 0.20181860256564024
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 11,
+      "kind": "permission",
+      "state": {
+        "tool": "read",
+        "approved": false,
+        "allowed": true,
+        "simulated": true
+      },
+      "metrics": {
+        "executed": 1
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 12,
+      "kind": "permission",
+      "state": {
+        "tool": "write",
+        "approved": false,
+        "allowed": false,
+        "simulated": true
+      },
+      "metrics": {
+        "executed": 0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 13,
+      "kind": "permission",
+      "state": {
+        "tool": "write",
+        "approved": true,
+        "allowed": true,
+        "simulated": true
+      },
+      "metrics": {
+        "executed": 1
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 14,
+      "kind": "permission",
+      "state": {
+        "tool": "unknown",
+        "approved": true,
+        "allowed": false,
+        "simulated": true
+      },
+      "metrics": {
+        "executed": 0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "neural_retrieval_and_hypotheses",
+  "config": {
+    "seed": 42,
+    "steps": 50
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "embedding_retrieval",
+      "state": {
+        "docs": [
+          "rover battery power",
+          "probe radio communication",
+          "rover cold temperature",
+          "battery capacity older plan"
+        ],
+        "queries": [
+          "battery power",
+          "radio antenna",
+          "cold rover",
+          "older capacity"
+        ],
+        "scores": [
+          [
+            0.9021081328392029,
+            -0.2681499123573303,
+            -0.545076847076416,
+            -0.07985087484121323
+          ],
+          [
+            -0.5435976982116699,
+            0.883833646774292,
+            -0.4349963366985321,
+            -0.15965722501277924
+          ],
+          [
+            -0.18998172879219055,
+            -0.3113176226615906,
+            0.9838237762451172,
+            -0.1902952343225479
+          ],
+          [
+            -0.3963525593280792,
+            -0.23288829624652863,
+            -0.23704110085964203,
+            0.9242104887962341
+          ]
+        ],
+        "embeddings": [
+          [
+            0.0020642876625061035,
+            -0.5231719017028809,
+            0.2612855136394501,
+            1.2127137184143066,
+            -0.43014663457870483,
+            -0.1360328197479248
+          ],
+          [
+            -0.061905622482299805,
+            0.7734652757644653,
+            0.07225845754146576,
+            -0.6221985220909119,
+            0.6344027519226074,
+            -0.9696025848388672
+          ],
+          [
+            1.1571744680404663,
+            -0.7730469107627869,
+            0.35962849855422974,
+            -0.5837152600288391,
+            0.4891275465488434,
+            0.6705965995788574
+          ],
+          [
+            -1.205859899520874,
+            -0.17590877413749695,
+            -0.5427172780036926,
+            -0.3451904356479645,
+            -1.1340854167938232,
+            1.0059943199157715
+          ]
+        ]
+      },
+      "metrics": {
+        "training_recall_at_1": 1.0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "retrieval_grounded_answer",
+      "state": {
+        "query": "rover battery",
+        "ranked": [
+          0,
+          3
+        ],
+        "scores": [
+          0.820755124092102,
+          -0.9022710919380188,
+          0.14723838865756989,
+          0.24641242623329163
+        ],
+        "cited_extracts": [
+          {
+            "id": 0,
+            "text": "rover battery power"
+          },
+          {
+            "id": 3,
+            "text": "battery capacity older plan"
+          }
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "hypothesis_update",
+      "state": {
+        "triples": [
+          [
+            "rover",
+            "has",
+            "battery"
+          ],
+          [
+            "battery",
+            "affected_by",
+            "cold"
+          ],
+          [
+            "rover",
+            "has",
+            "radio"
+          ]
+        ],
+        "two_hop_paths": [
+          [
+            "rover",
+            "battery",
+            "cold"
+          ]
+        ],
+        "hypotheses": [
+          "cold",
+          "radio fault"
+        ],
+        "prior": [
+          0.5,
+          0.5
+        ],
+        "likelihood": [
+          0.8,
+          0.2
+        ],
+        "posterior": [
+          0.8,
+          0.2
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}
