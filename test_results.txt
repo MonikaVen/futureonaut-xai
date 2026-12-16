@@ -1,0 +1,57 @@
+test_attention (test_core.TestStarter.test_attention) ... ok
+test_candidate_limit (test_core.TestStarter.test_candidate_limit) ... ok
+test_evaluation (test_core.TestStarter.test_evaluation) ... ok
+test_gradient (test_core.TestStarter.test_gradient) ... ok
+test_world_model (test_core.TestStarter.test_world_model) ... ok
+test_clipped_update_replay (test_neural.ObservableTests.test_clipped_update_replay) ... ok
+test_forward_replay (test_neural.ObservableTests.test_forward_replay) ... ok
+test_global_clip (test_neural.ObservableTests.test_global_clip) ... ok
+test_gradients_finite_difference (test_neural.ObservableTests.test_gradients_finite_difference) ... ok
+test_invalid_clip (test_neural.ObservableTests.test_invalid_clip) ... ok
+test_shapes (test_neural.ObservableTests.test_shapes) ... ok
+test_trace_snapshot (test_neural.ObservableTests.test_trace_snapshot) ... ok
+test_value_clip (test_neural.ObservableTests.test_value_clip) ... ok
+test_xor_learns (test_neural.ObservableTests.test_xor_learns) ... ok
+test_zero_and_small (test_neural.ObservableTests.test_zero_and_small) ... ok
+test_escape (test_visualisation.TestVisualisation.test_escape) ... ok
+test_reject_empty (test_visualisation.TestVisualisation.test_reject_empty) ... ok
+test_self_contained (test_visualisation.TestVisualisation.test_self_contained) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.187s
+
+OK
+TAP version 13
+# Subtest: all Python XOR predictions reproduced by TypeScript
+ok 1 - all Python XOR predictions reproduced by TypeScript
+  ---
+  duration_ms: 2.087288
+  type: 'test'
+  ...
+# Subtest: norm clipping matches Python
+ok 2 - norm clipping matches Python
+  ---
+  duration_ms: 0.374126
+  type: 'test'
+  ...
+# Subtest: value clipping and zero gradient
+ok 3 - value clipping and zero gradient
+  ---
+  duration_ms: 0.364969
+  type: 'test'
+  ...
+# Subtest: input validation
+ok 4 - input validation
+  ---
+  duration_ms: 0.634726
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 86.440529

@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "exhaustive_model_based_planning",
+  "config": {
+    "horizon": 3,
+    "gamma": 1.0
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            -1.0
+          ],
+          [
+            -1.0
+          ],
+          [
+            -1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            -0.9999999999999996
+          ],
+          [
+            -1.9999999999999998
+          ],
+          [
+            -3.0000000000000004
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": -6.0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            -1.0
+          ],
+          [
+            -1.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            -0.9999999999999996
+          ],
+          [
+            -1.9999999999999998
+          ],
+          [
+            -1.0000000000000009
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": -4.0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            -1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            -1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            -0.9999999999999996
+          ],
+          [
+            -1.8750122548043346e-16
+          ],
+          [
+            -0.9999999999999998
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": -1.9999999999999996
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            -1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            -0.9999999999999996
+          ],
+          [
+            -1.8750122548043346e-16
+          ],
+          [
+            0.9999999999999998
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 0.0
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            1.0
+          ],
+          [
+            -1.0
+          ],
+          [
+            -1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.1447664040697544e-15
+          ],
+          [
+            -0.9999999999999984
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 2.6645352591003757e-15
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            1.0
+          ],
+          [
+            -1.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.1447664040697544e-15
+          ],
+          [
+            1.000000000000001
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 2.000000000000002
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            -1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ],
+          [
+            2.000000000000001
+          ],
+          [
+            1.0000000000000027
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 4.0000000000000036
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 7,
+      "kind": "candidate_rollout",
+      "state": {
+        "actions": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "predicted_states": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ],
+          [
+            2.000000000000001
+          ],
+          [
+            3.000000000000002
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 6.0000000000000036
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 8,
+      "kind": "select_plan",
+      "state": {
+        "actions": [
+          [
+            1.0
+          ],
+          [
+            1.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      "metrics": {
+        "predicted_return": 6.0000000000000036
+      },
+      "equation": null,
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "gradient_descent",
+  "config": {
+    "learning_rate": 0.1,
+    "steps": 30
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          4.0
+        ],
+        "gradient": [
+          8.0
+        ]
+      },
+      "metrics": {
+        "loss": 16.0,
+        "gradient_norm": 8.0
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          3.2
+        ],
+        "gradient": [
+          6.4
+        ]
+      },
+      "metrics": {
+        "loss": 10.240000000000002,
+        "gradient_norm": 6.4
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          2.56
+        ],
+        "gradient": [
+          5.12
+        ]
+      },
+      "metrics": {
+        "loss": 6.5536,
+        "gradient_norm": 5.12
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          2.048
+        ],
+        "gradient": [
+          4.096
+        ]
+      },
+      "metrics": {
+        "loss": 4.194304,
+        "gradient_norm": 4.096
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 4,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          1.6384
+        ],
+        "gradient": [
+          3.2768
+        ]
+      },
+      "metrics": {
+        "loss": 2.68435456,
+        "gradient_norm": 3.2768
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 5,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          1.31072
+        ],
+        "gradient": [
+          2.62144
+        ]
+      },
+      "metrics": {
+        "loss": 1.7179869184000003,
+        "gradient_norm": 2.62144
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 6,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          1.0485760000000002
+        ],
+        "gradient": [
+          2.0971520000000003
+        ]
+      },
+      "metrics": {
+        "loss": 1.0995116277760004,
+        "gradient_norm": 2.0971520000000003
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 7,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.8388608000000002
+        ],
+        "gradient": [
+          1.6777216000000004
+        ]
+      },
+      "metrics": {
+        "loss": 0.7036874417766403,
+        "gradient_norm": 1.6777216000000004
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 8,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.6710886400000001
+        ],
+        "gradient": [
+          1.3421772800000003
+        ]
+      },
+      "metrics": {
+        "loss": 0.45035996273704976,
+        "gradient_norm": 1.3421772800000003
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 9,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.5368709120000001
+        ],
+        "gradient": [
+          1.0737418240000003
+        ]
+      },
+      "metrics": {
+        "loss": 0.2882303761517119,
+        "gradient_norm": 1.0737418240000003
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 10,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.4294967296000001
+        ],
+        "gradient": [
+          0.8589934592000003
+        ]
+      },
+      "metrics": {
+        "loss": 0.18446744073709562,
+        "gradient_norm": 0.8589934592000003
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 11,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.3435973836800001
+        ],
+        "gradient": [
+          0.6871947673600002
+        ]
+      },
+      "metrics": {
+        "loss": 0.11805916207174119,
+        "gradient_norm": 0.6871947673600002
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 12,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.27487790694400005
+        ],
+        "gradient": [
+          0.5497558138880001
+        ]
+      },
+      "metrics": {
+        "loss": 0.07555786372591435,
+        "gradient_norm": 0.5497558138880001
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 13,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.21990232555520003
+        ],
+        "gradient": [
+          0.43980465111040007
+        ]
+      },
+      "metrics": {
+        "loss": 0.04835703278458518,
+        "gradient_norm": 0.43980465111040007
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 14,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.17592186044416003
+        ],
+        "gradient": [
+          0.35184372088832006
+        ]
+      },
+      "metrics": {
+        "loss": 0.030948500982134516,
+        "gradient_norm": 0.35184372088832006
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 15,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.140737488355328
+        ],
+        "gradient": [
+          0.281474976710656
+        ]
+      },
+      "metrics": {
+        "loss": 0.019807040628566086,
+        "gradient_norm": 0.281474976710656
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 16,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.11258999068426241
+        ],
+        "gradient": [
+          0.22517998136852482
+        ]
+      },
+      "metrics": {
+        "loss": 0.012676506002282296,
+        "gradient_norm": 0.22517998136852482
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 17,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.09007199254740993
+        ],
+        "gradient": [
+          0.18014398509481985
+        ]
+      },
+      "metrics": {
+        "loss": 0.00811296384146067,
+        "gradient_norm": 0.18014398509481985
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 18,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.07205759403792794
+        ],
+        "gradient": [
+          0.14411518807585588
+        ]
+      },
+      "metrics": {
+        "loss": 0.005192296858534828,
+        "gradient_norm": 0.14411518807585588
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 19,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.057646075230342354
+        ],
+        "gradient": [
+          0.11529215046068471
+        ]
+      },
+      "metrics": {
+        "loss": 0.0033230699894622904,
+        "gradient_norm": 0.11529215046068471
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 20,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.04611686018427388
+        ],
+        "gradient": [
+          0.09223372036854777
+        ]
+      },
+      "metrics": {
+        "loss": 0.0021267647932558657,
+        "gradient_norm": 0.09223372036854777
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 21,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.03689348814741911
+        ],
+        "gradient": [
+          0.07378697629483821
+        ]
+      },
+      "metrics": {
+        "loss": 0.0013611294676837541,
+        "gradient_norm": 0.07378697629483821
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 22,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.029514790517935284
+        ],
+        "gradient": [
+          0.05902958103587057
+        ]
+      },
+      "metrics": {
+        "loss": 0.0008711228593176025,
+        "gradient_norm": 0.05902958103587057
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 23,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.02361183241434823
+        ],
+        "gradient": [
+          0.04722366482869646
+        ]
+      },
+      "metrics": {
+        "loss": 0.0005575186299632657,
+        "gradient_norm": 0.04722366482869646
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 24,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.018889465931478583
+        ],
+        "gradient": [
+          0.037778931862957166
+        ]
+      },
+      "metrics": {
+        "loss": 0.00035681192317649007,
+        "gradient_norm": 0.037778931862957166
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 25,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.015111572745182867
+        ],
+        "gradient": [
+          0.030223145490365734
+        ]
+      },
+      "metrics": {
+        "loss": 0.00022835963083295366,
+        "gradient_norm": 0.030223145490365734
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 26,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.012089258196146294
+        ],
+        "gradient": [
+          0.024178516392292588
+        ]
+      },
+      "metrics": {
+        "loss": 0.00014615016373309035,
+        "gradient_norm": 0.024178516392292588
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 27,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.009671406556917036
+        ],
+        "gradient": [
+          0.01934281311383407
+        ]
+      },
+      "metrics": {
+        "loss": 9.353610478917783e-05,
+        "gradient_norm": 0.01934281311383407
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 28,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.007737125245533628
+        ],
+        "gradient": [
+          0.015474250491067256
+        ]
+      },
+      "metrics": {
+        "loss": 5.9863107065073806e-05,
+        "gradient_norm": 0.015474250491067256
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 29,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.006189700196426903
+        ],
+        "gradient": [
+          0.012379400392853806
+        ]
+      },
+      "metrics": {
+        "loss": 3.8312388521647236e-05,
+        "gradient_norm": 0.012379400392853806
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 30,
+      "kind": "optimisation_step",
+      "state": {
+        "parameters": [
+          0.004951760157141522
+        ],
+        "gradient": [
+          0.009903520314283045
+        ]
+      },
+      "metrics": {
+        "loss": 2.4519928653854235e-05,
+        "gradient_norm": 0.009903520314283045
+      },
+      "equation": "\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)",
+      "explanation": "Evaluate the objective and gradient at the current parameters.",
+      "provenance": "observed_computation"
+    }
+  ]
+}

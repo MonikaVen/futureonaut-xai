@@ -1,0 +1,78 @@
+
+> futureonaut-xai-visualisation@0.4.0 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> futureonaut-xai-visualisation@0.4.0 build
+> tsc -p tsconfig.json && python learning/build.py
+
+TAP version 13
+# Subtest: all Python XOR predictions reproduced by TypeScript
+ok 1 - all Python XOR predictions reproduced by TypeScript
+  ---
+  duration_ms: 3.348708
+  type: 'test'
+  ...
+# Subtest: norm clipping matches Python
+ok 2 - norm clipping matches Python
+  ---
+  duration_ms: 0.904572
+  type: 'test'
+  ...
+# Subtest: value clipping and zero gradient
+ok 3 - value clipping and zero gradient
+  ---
+  duration_ms: 0.395326
+  type: 'test'
+  ...
+# Subtest: input validation
+ok 4 - input validation
+  ---
+  duration_ms: 0.824136
+  type: 'test'
+  ...
+# Subtest: heterogeneous architecture and deterministic initialization
+ok 5 - heterogeneous architecture and deterministic initialization
+  ---
+  duration_ms: 3.199992
+  type: 'test'
+  ...
+# Subtest: XOR nonlinear fit and matched baseline
+ok 6 - XOR nonlinear fit and matched baseline
+  ---
+  duration_ms: 265.509719
+  type: 'test'
+  ...
+# Subtest: clipping and exact reconstruction
+ok 7 - clipping and exact reconstruction
+  ---
+  duration_ms: 2.243177
+  type: 'test'
+  ...
+# Subtest: analytic gradients agree with finite difference
+ok 8 - analytic gradients agree with finite difference
+  ---
+  duration_ms: 2.002625
+  type: 'test'
+  ...
+# Subtest: datasets change training targets
+ok 9 - datasets change training targets
+  ---
+  duration_ms: 3.168582
+  type: 'test'
+  ...
+# Subtest: worker returns bounded progress and rejects invalid chunks
+ok 10 - worker returns bounded progress and rejects invalid chunks
+  ---
+  duration_ms: 3.652172
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 361.352152

@@ -1,0 +1,25 @@
+test_attention (test_core.TestStarter.test_attention) ... ok
+test_candidate_limit (test_core.TestStarter.test_candidate_limit) ... ok
+test_evaluation (test_core.TestStarter.test_evaluation) ... ok
+test_gradient (test_core.TestStarter.test_gradient) ... ok
+test_world_model (test_core.TestStarter.test_world_model) ... ok
+test_invalid_default (test_learning.TestLearning.test_invalid_default) ... ok
+test_self_contained_export (test_learning.TestLearning.test_self_contained_export) ... ok
+test_clipped_update_replay (test_neural.ObservableTests.test_clipped_update_replay) ... ok
+test_forward_replay (test_neural.ObservableTests.test_forward_replay) ... ok
+test_global_clip (test_neural.ObservableTests.test_global_clip) ... ok
+test_gradients_finite_difference (test_neural.ObservableTests.test_gradients_finite_difference) ... ok
+test_invalid_clip (test_neural.ObservableTests.test_invalid_clip) ... ok
+test_shapes (test_neural.ObservableTests.test_shapes) ... ok
+test_trace_snapshot (test_neural.ObservableTests.test_trace_snapshot) ... ok
+test_value_clip (test_neural.ObservableTests.test_value_clip) ... ok
+test_xor_learns (test_neural.ObservableTests.test_xor_learns) ... ok
+test_zero_and_small (test_neural.ObservableTests.test_zero_and_small) ... ok
+test_escape (test_visualisation.TestVisualisation.test_escape) ... ok
+test_reject_empty (test_visualisation.TestVisualisation.test_reject_empty) ... ok
+test_self_contained (test_visualisation.TestVisualisation.test_self_contained) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.945s
+
+OK

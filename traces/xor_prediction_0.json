@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "mlp_prediction",
+  "config": {
+    "layers": [
+      2,
+      4,
+      1
+    ],
+    "activations": [
+      "tanh",
+      "sigmoid"
+    ],
+    "seed": 42,
+    "threshold": 0.5
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "input",
+      "state": {
+        "input": [
+          0.0,
+          0.0
+        ]
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": "The input layer holds the observed feature values.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "forward_layer",
+      "state": {
+        "layer": 1,
+        "inputs": [
+          0.0,
+          0.0
+        ],
+        "weights": [
+          [
+            1.2751943302453372,
+            -1.98779296549393
+          ],
+          [
+            1.81831639427727,
+            1.5210866689315357
+          ],
+          [
+            -3.065261032436124,
+            -3.1916950513969287
+          ],
+          [
+            -1.457443089435815,
+            0.41607156163428416
+          ]
+        ],
+        "biases": [
+          -0.7529663994361496,
+          -2.476742516136289,
+          1.2894042113620972,
+          -0.016824470181080138
+        ],
+        "contributions": [
+          [
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        "weighted_sum": [
+          -0.7529663994361496,
+          -2.476742516136289,
+          1.2894042113620972,
+          -0.016824470181080138
+        ],
+        "activation": "tanh",
+        "outputs": [
+          -0.6369153309679044,
+          -0.9859814218903286,
+          0.85897042033031,
+          -0.016822882900271494
+        ]
+      },
+      "metrics": {},
+      "equation": "z_j=\\sum_i W_{ji}a_i+b_j;\\quad a_j=f(z_j)",
+      "explanation": "Multiply each incoming activation by its connection weight, sum the products and bias, then apply the activation.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "forward_layer",
+      "state": {
+        "layer": 2,
+        "inputs": [
+          -0.6369153309679044,
+          -0.9859814218903286,
+          0.85897042033031,
+          -0.016822882900271494
+        ],
+        "weights": [
+          [
+            2.398163576334984,
+            -3.33497295825761,
+            -4.3677300738235765,
+            2.1276288393730662
+          ]
+        ],
+        "biases": [
+          -1.6002735725363042
+        ],
+        "contributions": [
+          [
+            -1.5274271479365698,
+            3.288221379348634,
+            -3.7517509374015736,
+            -0.03579285082001364
+          ]
+        ],
+        "weighted_sum": [
+          -3.6270231293458273
+        ],
+        "activation": "sigmoid",
+        "outputs": [
+          0.025906254287342955
+        ]
+      },
+      "metrics": {},
+      "equation": "z_j=\\sum_i W_{ji}a_i+b_j;\\quad a_j=f(z_j)",
+      "explanation": "Multiply each incoming activation by its connection weight, sum the products and bias, then apply the activation.",
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 3,
+      "kind": "prediction",
+      "state": {
+        "prediction": [
+          0.025906254287342955
+        ],
+        "predicted_class": 0
+      },
+      "metrics": {},
+      "equation": null,
+      "explanation": "The final activation is the model output; thresholding a single sigmoid output gives a binary class.",
+      "provenance": "observed_computation"
+    }
+  ]
+}

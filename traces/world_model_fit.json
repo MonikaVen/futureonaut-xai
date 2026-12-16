@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "linear_world_model_fit",
+  "config": {
+    "samples": 100
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "fit",
+      "state": {
+        "weights": [
+          [
+            1.0000000000000007
+          ],
+          [
+            0.9999999999999998
+          ],
+          [
+            2.5658798436962915e-16
+          ]
+        ]
+      },
+      "metrics": {
+        "train_mse": 3.2799836550429324e-31
+      },
+      "equation": "\\hat{s}_{t+1}=W[s_t;a_t;1]",
+      "explanation": null,
+      "provenance": "observed_computation"
+    }
+  ]
+}

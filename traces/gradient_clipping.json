@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "gradient_clipping",
+  "config": {
+    "mode": "norm",
+    "threshold": 5.0
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "gradient_clipping",
+      "state": {
+        "raw_gradients": {
+          "weights": [
+            3.0,
+            4.0
+          ],
+          "bias": [
+            12.0
+          ]
+        },
+        "clipped_gradients": {
+          "weights": [
+            1.153846153846154,
+            1.5384615384615385
+          ],
+          "bias": [
+            4.615384615384616
+          ]
+        },
+        "scale": 0.38461538461538464,
+        "threshold": 5.0,
+        "mode": "norm"
+      },
+      "metrics": {
+        "norm_before": 13.0,
+        "norm_after": 5.0,
+        "clipped_components": 3
+      },
+      "equation": "g\\prime=g\\min(1,c/\\|g\\|_2)",
+      "explanation": "Global norm clipping preserves direction; value clipping bounds each component independently.",
+      "provenance": "observed_computation"
+    }
+  ]
+}

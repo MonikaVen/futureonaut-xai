@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "scaled_dot_product_attention",
+  "config": {
+    "causal": true
+  },
+  "events": [
+    {
+      "step": 0,
+      "kind": "compatibility",
+      "state": {
+        "scores": [
+          [
+            0.5773502691896258,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5773502691896258,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.5773502691896258
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": "S=QK^T/\\sqrt{d_k}",
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 1,
+      "kind": "normalisation",
+      "state": {
+        "weights": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.35954252431937245,
+            0.6404574756806275,
+            0.0
+          ],
+          [
+            0.26445846149561975,
+            0.26445846149561975,
+            0.47108307700876045
+          ]
+        ],
+        "mask": [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": "A=\\mathrm{softmax}(S)",
+      "explanation": null,
+      "provenance": "observed_computation"
+    },
+    {
+      "step": 2,
+      "kind": "aggregation",
+      "state": {
+        "output": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.35954252431937245,
+            0.6404574756806275,
+            0.0
+          ],
+          [
+            0.26445846149561975,
+            0.26445846149561975,
+            0.47108307700876045
+          ]
+        ]
+      },
+      "metrics": {},
+      "equation": "O=AV",
+      "explanation": "Attention weights describe this operation, not a complete causal explanation of model decisions.",
+      "provenance": "observed_computation"
+    }
+  ]
+}

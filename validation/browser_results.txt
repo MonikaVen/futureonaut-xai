@@ -1,0 +1,8 @@
+initial Epoch 0 · MSE 0.26995 · training accuracy 50%
+trained Epoch 1000 · MSE 0.00088 · training accuracy 100%
+objective Evidence check passed: matched nonlinear run outperformed the single-layer baseline. Explain why; this does not certify mastery.
+pair Matched initial parameters · raw 0.03605 · unclipped 0.03605 · clipped 0.01000 · cap 0.01. Constraint demonstrated.
+paused Paused at epoch 100. Continue with a training button.
+prediction Prediction: 0.22030 · class 0
+download futureonaut-evidence.json
+worker events 4 errors []
