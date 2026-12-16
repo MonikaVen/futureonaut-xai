@@ -1,6 +1,35 @@
-# Futureonaut XAI 0.3.0 — Observable AI with TypeScript animations
+# Repository status
 
-A NumPy educational AI library with a bundled, offline TypeScript visualisation engine. No Node.js or web server is required for end users. This release extends the v0.2 source snapshot, not a clone of the remote GitHub repository.
+The v0.4 standalone browser demo is available in `demos/Dynamic_Model_Builder.html`. The full Python/TypeScript source distribution has not yet been transferred to this repository. The following documentation describes the tested local v0.4 distribution; source-install commands require that distribution.
+
+# Futureonaut XAI 0.4.0 — Dynamic model builder and browser training
+
+A NumPy educational AI library with a bundled, offline TypeScript visualisation engine. No Node.js or web server is required for end users. This release extends the tested local v0.3 source snapshot, not a clone of the remote GitHub repository.
+
+## New in v0.4: interactive learning laboratory
+
+```python
+from futureonaut_xai import export_learning_lab
+
+export_learning_lab('teach_the_machine.html', open_browser=True,
+                    defaults={'depth': 2, 'dataset': 'xor', 'seed': 42})
+```
+
+Open `demos/Dynamic_Model_Builder.html` for a ready-to-run version. No server, CDN, Node.js or Python runtime is needed to use the generated HTML. The frontend performs full-batch mean-squared-error SGD in TypeScript with a sigmoid output. Its editable architecture has two inputs, zero to three hidden layers (independent widths from 1–8 and activation functions), and one output. Configure XOR, AND, OR or XNOR, seed, learning rate, gradient clipping mode/threshold, and target epoch (maximum 10,000). Build/reset applies the selected configuration and reinitialises the network. Train one step, 100 steps or to a target; pause retains the last completed chunk. Training uses a blob Web Worker with batches of at most 25 updates and falls back to bounded main-thread batches if worker construction is unavailable. The displayed metrics and decision surface are refreshed at chunk boundaries.
+
+Select a sample or custom input, animate the forward pass, and inspect neuron calculations. The last training trace includes activation derivatives, error signals, raw and clipped gradients, and before/after weights and biases. Save runs and export JSON evidence including model snapshots, loss histories, the last detailed training trace, a matched clipping experiment, hypotheses and reflections. Saved runs live in browser memory until exported. The XOR comparison requires the same seed, dataset, learning rate, clipping settings and 1,000 epochs; different architectures have different initial parameter arrays. Clipping comparisons instead use identical arrays. These are formative checks, not validated grading or educational outcome measures. Decision surfaces interpolate Boolean training inputs and do not establish generalisation.
+
+### Development and verification
+
+```bash
+python -m pip install -e .
+python -m unittest discover -s tests -v
+npm install --prefix frontend
+npm test --prefix frontend
+python examples/learning_lab.py
+```
+
+`frontend/learning/` contains the TypeScript trainer, worker, interface, manifest and build script. `futureonaut_xai/web/` contains compiled assets. The new builder is a separate interface from the v0.3 trace viewer, and both are bundled in the Python package. The mission manifest configures the supplied lesson, not arbitrary new games. No server-side training, persistent accounts, arbitrary datasets, or full drag-and-drop architecture graph are included.
 
 ## Quick start
 
